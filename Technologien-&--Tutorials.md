@@ -4,7 +4,8 @@
 ## Client
 * [JavaScript](https://learnxinyminutes.com/docs/de-de/javascript-de/)
 * [vue.js](https://vuejs.org/v2/guide/)
-  Dynamisches Verhalten der Website, single page application features
+   Dynamisches Verhalten der Website, single page application features
+
 * [bootstrap](https://getbootstrap.com/getting-started/)
   Template fuer das Aussehen der Website
 
