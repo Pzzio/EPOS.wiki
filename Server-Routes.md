@@ -4,7 +4,7 @@
 		Request:
 			`GET /articles`
 		Respone:
-			`{
+			```{
 				articles: [
 					{
 						id: 1234,
@@ -18,7 +18,7 @@
 					},
 					{...}
 				]
-			}`
+			}```
     * [GET] Specific Article `/article/id`
 		Request:
 			`GET /article/<id>`
