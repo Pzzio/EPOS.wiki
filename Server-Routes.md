@@ -3,7 +3,7 @@
     * [GET] List All Articles `/articles`
     * [GET] Specific Article `/article/id`
     * [GET] List Possible Extra Ingredients `/article/id/ingredients`
-    * [GET]/[Update] Current Cart `/cart`
+    * [GET]/[UPDATE] Current Cart `/cart`
     * [POST] Add Item to Current Cart `/cart/addItem`
     * [DELETE]  Remove Item from Current Cart `/cart/removeItem`
     * [POST] Discard Current Cart `/cart/discard`
