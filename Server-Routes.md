@@ -1,25 +1,28 @@
-* Client Class
-    * [GET] Start Page Loader `/`
+# Client Class
+ * [GET] Start Page Loader `/`
     * [GET] List All Articles `/articles`
-		Request:
+      * Request
 			`GET /articles`
-		Respone:
-			```{
-				articles: [
-					{
-						id: 1234,
-						thumb_img: '/pizzaimg/1234',
-						name: 'Pizza XY'
-					},
-					{
-						id: 1235,
-						thumb_img: '/pizzaimg/1235',
-						name: 'Pizza IO'
-					},
-					{...}
-				]
-			}```
-    * [GET] Specific Article `/article/id`
+      * Respone
+    ```
+        {
+            articles: [
+                {
+                    id: 1234,
+                    thumb_img: '/pizzaimg/1234',
+                    name: 'Pizza XY'
+                },
+                {
+                    id: 1235,
+                    thumb_img: '/pizzaimg/1235',
+                    name: 'Pizza IO'
+                },
+                {...}
+             ]
+        }
+    ```
+
+* [GET] Specific Article `/article/id`
 		Request:
 			`GET /article/<id>`
 		Respone:
