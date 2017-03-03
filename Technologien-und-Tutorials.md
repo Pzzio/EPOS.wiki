@@ -15,4 +15,4 @@
 
 ## IDEs
 * [PyChar](https://www.jetbrains.com/pycharm/)
-  Von den gleichen Machern wie IntelliJ
+  Von Jetbrains
