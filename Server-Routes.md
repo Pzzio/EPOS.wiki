@@ -1,9 +1,9 @@
 # Client Class
- * [GET] Start Page Loader `/`
-    * [GET] List All Articles `/articles`
-      * Request
+* [GET] Start Page Loader `/`
+* [GET] List All Articles `/articles`
+    * Request
 			`GET /articles`
-      * Respone
+    * Respone
     ```
         {
             articles: [
@@ -22,24 +22,24 @@
         }
     ```
 
-    * [GET] Specific Article `/article/id`
-        * Request:
+* [GET] Specific Article `/article/id`
+    * Request:
 			`GET /article/<id>`
-        * Respone:
+    * Respone:
     ```
-			{
-				id: 1234,
-				name: "Pizza Magerita",
-				img: "/pizzapics/id",
-				description: "TEXT TEXT",
-				price: 1.11,
-				tax: 0.19,
-				ingredients: [
-								{id: 1, name: "Cheese"},
-								{id: 2,name: "Tomato"}
-							 ]
-				extra_ingredients: [{id: 3,name: "Extra 1", price : 1}, {id: 4,name: "Champinions", price : 1} ]
-			}
+		{
+			id: 1234,
+			name: "Pizza Magerita",
+			img: "/pizzapics/id",
+			description: "TEXT TEXT",
+			price: 1.11,
+			tax: 0.19,
+			ingredients: [
+							{id: 1, name: "Cheese"},
+							{id: 2,name: "Tomato"}
+						 ],
+			extra_ingredients: [{id: 3,name: "Extra 1", price : 1}, {id: 4,name: "Champinions", price : 1} ]
+		}
     ```
     * [GET] List Possible Extra Ingredients `/article/id/ingredients`
 		Request:
