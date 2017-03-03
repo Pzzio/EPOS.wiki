@@ -41,17 +41,19 @@
 			extra_ingredients: [{id: 3,name: "Extra 1", price : 1}, {id: 4,name: "Champinions", price : 1} ]
 		}
     ```
-    * [GET] List Possible Extra Ingredients `/article/id/ingredients`
-		Request:
+* [GET] List Possible Extra Ingredients `/article/id/ingredients`
+    * Request:
 			`GET /article/<id>/ingredients`
-		Respone:
-			`{
-				[
-					{id: 1,name: "Extra 1", price : 1},
-					{id: 2,name: "Extra 2", price : 1},
-					{...}
-				]
-			}`
+    * Respone:
+    ```
+        {
+            [
+                {id: 1,name: "Extra 1", price : 1},
+                {id: 2,name: "Extra 2", price : 1},
+                {...}
+            ]
+        }
+    ```
     * [GET]/[Update] Current Cart `/cart`
 		Request:
 				`GET /cart`
