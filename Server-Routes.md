@@ -22,11 +22,12 @@
         }
     ```
 
-* [GET] Specific Article `/article/id`
-		Request:
+    * [GET] Specific Article `/article/id`
+        * Request:
 			`GET /article/<id>`
-		Respone:
-			`{
+        * Respone:
+    ```
+			{
 				id: 1234,
 				name: "Pizza Magerita",
 				img: "/pizzapics/id",
@@ -38,7 +39,8 @@
 								{id: 2,name: "Tomato"}
 							 ]
 				extra_ingredients: [{id: 3,name: "Extra 1", price : 1}, {id: 4,name: "Champinions", price : 1} ]
-			}`
+			}
+    ```
     * [GET] List Possible Extra Ingredients `/article/id/ingredients`
 		Request:
 			`GET /article/<id>/ingredients`
