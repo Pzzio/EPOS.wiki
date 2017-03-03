@@ -75,7 +75,7 @@
             },
             {...}
         ]
-}
+    }
     ```
 
 * [POST] Add Item to Current Cart `/cart/addItem`
