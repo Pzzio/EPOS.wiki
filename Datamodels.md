@@ -81,6 +81,7 @@
 							 {
 							  id: 1,
 							  pizzaId: 1234,
+                                                          amount: 2,
 							  name: "Pizza Magerita",
 							  thumb_img: "/pizzapics/thumb/id",
 							  base_price: 1.11,
