@@ -16,12 +16,12 @@
              articles: [
                         {
                          id: 1234,
-                         thumb_img: '/pizzaimg/1234',
+                         thumb_img: '/pizzaimg/thumb/thumb_1234.svg',
                          name: 'Pizza XY'
                         },
                         {
                          id: 1235,
-                         thumb_img: '/pizzaimg/1235',
+                         thumb_img: '/pizzaimg/thumb/thumb_1235.svg',
                          name: 'Pizza IO'
                         },
                         {...}
@@ -44,7 +44,7 @@
 		{
 			id: 1234,
 			name: "Pizza Magerita",
-			img: "/pizzapics/id",
+			img: "/pizzaimg/1234.svg",
 			description: "TEXT TEXT",
 			price: 1.11,
 			tax: 0.19,
@@ -97,7 +97,7 @@
                 pizzaId: 1234,
                 amount: 2,
                 name: "Pizza Magerita",
-                thumb_img: "/pizzapics/thumb/id",
+                thumb_img: "/pizzapics/thumb/thumb_1234.svg",
                 base_price: 1.11,
                 tax: 0.19,
                     extra_ingredients: [
