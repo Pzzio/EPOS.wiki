@@ -70,38 +70,7 @@
 				    ]
 			}
 			```
-        * Carts
-		```
-		{
-		 carts: [
-				 {
-				  id:1,
-				  session_reference_or_even_cookie: "x/ias6(/87xask1",
-				  articles: [
-							 {
-							  id: 1,
-							  pizzaId: 1234,
-                                                          amount: 2,
-							  name: "Pizza Magerita",
-							  thumb_img: "/pizzapics/thumb/id",
-							  base_price: 1.11,
-							  tax: 0.19,
-							  extra_ingredients: [
-												  {
-												   id: 3,
-												   name: "Extra 1", 
-												   total_price : 1,
-												  },
-												  {...}
-												 ]
-							 },
-							 {...}
-						   ]
-				 },
-				 {...}
-			    ]
-		}
-		```
+        
         * Order & Payment
 			* Order Methods
 			```
