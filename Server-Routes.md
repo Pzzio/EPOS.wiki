@@ -1,32 +1,46 @@
 # Client Class
 * [GET] Start Page Loader `/`
-* [GET] List All Articles `/articles`
+* List All Articles
     * Request
-			`GET /articles`
+        * Path: `/articles`
+        * Method: `GET`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
     * Respone
-    ```
-        {
-            articles: [
-                {
-                    id: 1234,
-                    thumb_img: '/pizzaimg/1234',
-                    name: 'Pizza XY'
-                },
-                {
-                    id: 1235,
-                    thumb_img: '/pizzaimg/1235',
-                    name: 'Pizza IO'
-                },
-                {...}
-             ]
-        }
-    ```
+        * Statuscode: `200`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
+            {
+             articles: [
+                        {
+                         id: 1234,
+                         thumb_img: '/pizzaimg/1234',
+                         name: 'Pizza XY'
+                        },
+                        {
+                         id: 1235,
+                         thumb_img: '/pizzaimg/1235',
+                         name: 'Pizza IO'
+                        },
+                        {...}
+                       ]
+            }
+        ```
 
-* [GET] Specific Article `/article/id`
-    * Request:
-			`GET /article/<id>`
-    * Respone:
-    ```
+* Specific Article
+    * Request
+        * Path: `/article/<id>`
+        * Method: `GET`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+    * Respone
+        * Statuscode: `200`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
 		{
 			id: 1234,
 			name: "Pizza Magerita",
@@ -40,30 +54,48 @@
 						 ],
 			extra_ingredients: [{id: 3,name: "Extra 1", price : 1}, {id: 4,name: "Champinions", price : 1} ]
 		}
-    ```
-* [GET] List Possible Extra Ingredients `/article/id/ingredients`
-    * Request:
-			`GET /article/<id>/ingredients`
-    * Respone:
-    ```
-        {
-            extra_ingredients: [
-                {id: 1,name: "Extra 1", price : 1},
-                {id: 2,name: "Extra 2", price : 1},
-                {...}
-            ]
-        }
-    ```
-* [GET]/[Update] Current Cart `/cart`
-    * Request:
-				`GET /cart`
-    * Respone:
-    ```
+        ```
+
+* List Possible Extra Ingredients (perhaps nonsense)
+    * Request
+        * Path: `/article/<id>/ingredients`
+        * Method: `GET`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+    * Respone
+        * Statuscode: `200`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
+            {
+                extra_ingredients: [
+                    {id: 1,name: "Extra 1", price : 1},
+                    {id: 2,name: "Extra 2", price : 1},
+                    {...}
+                ]
+            }
+        ```
+
+* Get Current Cart
+    * Request
+        * Path: `/cart`
+        * Method: `GET`
+        * Header:
+            * Cookie: `x/ias6(/87xask1`
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+    * Respone
+        * Statuscode: `200`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
     {
         articles: [
             {
                 id: 1,
                 pizzaId: 1234,
+                amount: 2,
                 name: "Pizza Magerita",
                 thumb_img: "/pizzapics/thumb/id",
                 base_price: 1.11,
@@ -76,11 +108,93 @@
             {...}
         ]
     }
-    ```
+        ```
+* Update Current Cart
+    * Request
+        * Path: `/cart`
+        * Method: `UPDATE`
+        * Header:
+            * Cookie: `x/ias6(/87xask1`
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
+    {
+     new_amounts: [
+                   {id: 1, amount: 5},
+                   {...}
+                  ]
+    }
+        ```
+    * Respone
+        * Statuscode: `205` | `400`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
 
-* [POST] Add Item to Current Cart `/cart/addItem`
-* [DELETE]  Remove Item from Current Cart `/cart/removeItem`
-* [POST] Discard Current Cart `/cart/discard`
+* Add Item to Current Cart
+    * Request
+        * Path: `/cart/addItem`
+        * Method: `POST`
+        * Header:
+            * Cookie: `x/ias6(/87xask1`
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
+               {
+                pizzaId: 1234,
+                amount: 2,
+                extra_ingredients: [
+                                    {id: 3},
+                                    {...}
+                                   ]
+               }
+        ```
+    * Respone
+        * Statuscode: `205` | `400`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload on Error:
+        ```
+         {
+          error: "ERROR_CART_INVALID_ARTICLE_ID"
+         }
+        ```
+
+* Remove Item from Current Cart
+    * Request
+        * Path: `/cart/removeItem`
+        * Method: `DELETE`
+        * Header:
+            * Cookie: `x/ias6(/87xask1`
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
+               {
+                removal_ids: [
+                              {id: 1},
+                              {id: 3},
+                              {...}
+                             ]
+               }
+        ```
+    * Respone
+        * Statuscode: `205` | `404`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload on Error:
+        ```
+         {
+          error: "ERROR_CART_ITEM_NOT_FOUND"
+         }
+        ```
+* Discard Current Cart `/cart/discard`
+    * Request
+        * Path: `/cart/discard`
+        * Method: `POST`
+        * Header:
+            * Cookie: `x/ias6(/87xask1`
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+    * Respone
+        * Statuscode: `205`
 * [POST] Checkout Cart `/cart/checkout`
 * [GET]/[POST] Shipping Formular `/shipping`
 * [POST] Cancel Shipping `/shipping/cancel`
