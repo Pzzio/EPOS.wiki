@@ -114,10 +114,10 @@
 							  ]
 			}
 			```
-			* Costumers 
+			* Customers 
 			```
 			{
-			 costumers: [
+			 customers: [
 						 {
 						  id: 1,
 						  type: "Person",
