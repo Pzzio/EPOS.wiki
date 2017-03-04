@@ -77,6 +77,53 @@
             }
         ```
 * [POST] Checkout Cart `/cart/checkout`
+    * Request
+        * Path: `/article/<id>/ingredients`
+        * Method: `POST`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+        ```
+{
+ articles: [
+            {id:1, amount:2, extra_ingredients:[
+                                                {id:3, amount:2},
+                                                {id:4, amount:1}
+                                               ]
+            {...},
+           ]
+}
+       ```
+    * Respone
+        * Statuscode: `200` | `400`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice+json`
+        * Payload:
+            * On Success
+            ```
+{
+articles: [
+            {
+                id: 1,
+                pizzaId: 1234,
+                amount: 2,
+                base_price: 1.11,
+                tax: 0.19,
+                    extra_ingredients: [
+                                        {id: 3, name: "Extra 1", price : 1, tax: 0.07},
+                                        {...}
+                                        ]
+            },
+            {...}
+        ]
+}
+            ```
+            * On Bad Request
+            ```
+{
+ error: "Article with Name: XYZ does not exist."
+}
+            ```
 * [GET]/[POST] Shipping Formular `/shipping`
 * [POST] Cancel Shipping `/shipping/cancel`
 * [GET] Payment Methods `/payment/methods`
