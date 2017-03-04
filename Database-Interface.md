@@ -1,6 +1,6 @@
 ## Disclaimer
 * Also optional: setter functions that will modify existing entries setterFunc(id, json:data)
-* **If optional functions were not fully implemented, please create static data inside the json files.....**
+* **If optional functions were not fully implemented, please create static data inside the json files instead.....**
 
 ***
 
