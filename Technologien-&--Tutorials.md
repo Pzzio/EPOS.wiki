@@ -6,6 +6,9 @@
 * [vue.js](https://vuejs.org/v2/guide/)
    Dynamisches Verhalten der Website, single page application features
 
+  * [YouTube Tutorials 1](https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O)
+  * [YouTube Tutorials 1](https://www.youtube.com/playlist?list=PL55RiY5tL51p-YU-Uw90qQH419BM4Iz07)
+
 * [bootstrap](https://getbootstrap.com/getting-started/)
   Template fuer das Aussehen der Website
 
