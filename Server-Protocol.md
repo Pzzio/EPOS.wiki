@@ -70,8 +70,8 @@
         ```
             {
                 extra_ingredients: [
-                    {id: 1,name: "Extra 1", price : 1},
-                    {id: 2,name: "Extra 2", price : 1},
+                    {id: 1,name: "Extra 1", price : 1, tax_id: 2},
+                    {id: 2,name: "Extra 2", price : 1, tax_id: 2},
                     {...}
                 ]
             }
