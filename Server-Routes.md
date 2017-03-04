@@ -47,7 +47,7 @@
     * Respone:
     ```
         {
-            [
+            extra_ingredients: [
                 {id: 1,name: "Extra 1", price : 1},
                 {id: 2,name: "Extra 2", price : 1},
                 {...}
