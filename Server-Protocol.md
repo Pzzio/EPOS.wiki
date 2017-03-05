@@ -12,21 +12,17 @@
             * Content-Type: `application/com.rosettis.pizzaservice+json`
         * Payload:
         ```
-            {
-             articles: [
-                        {
-                         id: 1234,
-                         thumb_img_url: '/pizzaimg/thumb/thumb_1234.svg',
-                         name: 'Pizza XY'
-                        },
-                        {
-                         id: 1235,
-                         thumb_img_url: '/pizzaimg/thumb/thumb_1235.svg',
-                         name: 'Pizza IO'
-                        },
-                        {...}
-                       ]
-            }
+		{
+			"articles": [{
+				"id": "1234",
+				"thumb_img_url": "/pizzaimg/thumb/thumb_1234.svg",
+				"name": "Pizza XY"
+			}, {
+				"id": "1235",
+				"thumb_img_url": "/pizzaimg/thumb/thumb_1235.svg",
+				"name": "Pizza IO"
+			}]
+		}
         ```
 
 * Specific Article
@@ -41,18 +37,29 @@
             * Content-Type: `application/com.rosettis.pizzaservice+json`
         * Payload:
         ```
-		{
-			id: 1234,
-			name: "Pizza Magerita",
-			img: "/pizzaimg/1234.svg",
-			description: "TEXT TEXT",
-			price: 1.11,
-			tax: 0.19,
-			ingredients: [
-							{id: 1, name: "Cheese"},
-							{id: 2,name: "Tomato"}
-						 ],
-			extra_ingredients: [{id: 3,name: "Extra 1", price : 1}, {id: 4,name: "Champinions", price : 1} ]
+        {
+			"id": "1234",
+			"name": "Pizza Magarita",
+			"img_url": "/pizzaimg/1234.svg",
+			"description": "TEXT TEXT",
+			"price": "1.11",
+			"tax": "0.19",
+			"ingredients": [{
+				"id": "1",
+				"name": "Cheese"
+			}, {
+				"id": 2,
+				"name": "Tomato"
+			}],
+			"extra_ingredients": [{
+				"id": "3",
+				"name": "Extra 1",
+				"price": "1"
+			}, {
+				"id": "4",
+				"name": "Champinions",
+				"price": "1"
+			}]
 		}
         ```
 
@@ -68,13 +75,19 @@
             * Content-Type: `application/com.rosettis.pizzaservice+json`
         * Payload:
         ```
-            {
-                extra_ingredients: [
-                    {id: 1,name: "Extra 1", price : 1, tax_id: 2},
-                    {id: 2,name: "Extra 2", price : 1, tax_id: 2},
-                    {...}
-                ]
-            }
+        {
+			"extra_ingredients": [{
+				"id": "1",
+				"name": "Extra 1",
+				"price": "1",
+				"tax_id": "2"
+			}, {
+				"id": "2",
+				"name": "Extra 2",
+				"price": "1",
+				"tax_id": "2"
+			}]
+		}
         ```
 * [POST] Checkout Cart `/cart/checkout`
     * Request
@@ -84,16 +97,30 @@
             * Content-Type: `application/com.rosettis.pizzaservice+json`
         * Payload:
         ```
-{
- articles: [
-            {id:1, amount:2, extra_ingredients:[
-                                                {id:3, amount:2},
-                                                {id:4, amount:1}
-                                               ]
-            {...},
-           ]
-}
-       ```
+		{
+			"articles": [{
+				"id": "1",
+				"amount": "2",
+				"extra_ingredients": [{
+					"id": "3",
+					"amount": "2"
+				}, {
+					"id": "4",
+					"amount": "1"
+				}]
+			}, {
+				"id": "2",
+				"amount": "2",
+				"extra_ingredients": [{
+					"id": "3",
+					"amount": "2"
+				}, {
+					"id": "4",
+					"amount": "1"
+				}]
+			}]
+		}
+        ```
     * Respone
         * Statuscode: `200` | `400`
         * Header:
@@ -101,28 +128,49 @@
         * Payload:
             * On Success
             ```
-{
-articles: [
-            {
-                id: 1,
-                pizzaId: 1234,
-                amount: 2,
-                base_price: 1.11,
-                tax: 0.19,
-                    extra_ingredients: [
-                                        {id: 3, name: "Extra 1", price : 1, tax: 0.07},
-                                        {...}
-                                        ]
-            },
-            {...}
-        ]
-}
+			{
+				"articles": [{
+					"id": "1",
+					"pizzaId": "1234",
+					"amount": "2",
+					"base_price": "1.11",
+					"tax": "0.19",
+					"extra_ingredients": [{
+						"id": "3",
+						"name": "Extra 3",
+						"price": "1",
+						"tax": "0.07"
+					}, {
+						"id": "4",
+						"name": "Extra 3",
+						"price": "1.5",
+						"tax": "0.07"
+					}]
+				}, {
+					"id": "2",
+					"pizzaId": "1234",
+					"amount": "2",
+					"base_price": "1.40",
+					"tax": "0.19",
+					"extra_ingredients": [{
+						"id": "3",
+						"name": "Extra 3",
+						"price": "1",
+						"tax": "0.07"
+					}, {
+						"id": "4",
+						"name": "Extra 3",
+						"price": "1.5",
+						"tax": "0.07"
+					}]
+				}]
+			}
             ```
             * On Bad Request
             ```
-{
- error: "Article with Name: XYZ does not exist."
-}
+			{
+				"error": "Article with Name: XYZ does not exist."
+			}
             ```
 * [GET]/[POST] Shipping Formular `/shipping`
 * [POST] Cancel Shipping `/shipping/cancel`
