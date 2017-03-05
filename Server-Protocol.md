@@ -16,12 +16,12 @@
              articles: [
                         {
                          id: 1234,
-                         thumb_img: '/pizzaimg/thumb/thumb_1234.svg',
+                         thumb_img_url: '/pizzaimg/thumb/thumb_1234.svg',
                          name: 'Pizza XY'
                         },
                         {
                          id: 1235,
-                         thumb_img: '/pizzaimg/thumb/thumb_1235.svg',
+                         thumb_img_url: '/pizzaimg/thumb/thumb_1235.svg',
                          name: 'Pizza IO'
                         },
                         {...}
