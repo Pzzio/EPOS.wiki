@@ -90,9 +90,9 @@
 			}]
 		}
         ```
-* [POST] Checkout Cart `/cart/checkout`
+* Checkout Cart 
     * Request
-        * Path: `/article/<id>/ingredients`
+        * Path: `/cart/checkout`
         * Method: `POST`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice+json`
@@ -100,8 +100,9 @@
         ```
 		{
 			"articles": [{
-				"id": "1",
-				"amount": "2",
+				"id": 0,
+                                "article_id": 0,
+				"amount": 2,
 				"extra_ingredients": [{
 					"id": "3",
 					"amount": "2"
@@ -110,8 +111,9 @@
 					"amount": "1"
 				}]
 			}, {
-				"id": "2",
+				"id": "1",
 				"amount": "2",
+                                "article_id" : 1,
 				"extra_ingredients": [{
 					"id": "3",
 					"amount": "2"
@@ -119,11 +121,12 @@
 					"id": "4",
 					"amount": "1"
 				}]
-			}]
+			}],
+                        "total_price": 123456 
 		}
         ```
     * Respone
-        * Statuscode: `200` | `400`
+        * Statuscode: `200` | `400` | `409` | ``
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice+json`
         * Payload:
