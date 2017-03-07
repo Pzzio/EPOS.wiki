@@ -64,7 +64,7 @@
       }
         ```
 
-* List Possible Extra Ingredients (perhaps nonsense)
+* List Possible Extra Ingredients (actually nonsense)
     * Request
         * Path: `/article/<id>/ingredients`
         * Method: `GET`
@@ -102,7 +102,7 @@
 			"articles": [{
 				"id": 0,
                                 "article_id": 0,
-				"amount": 2,
+                                "amount": 2,
 				"extra_ingredients": [{
 					"id": "3",
 					"amount": "2"
@@ -112,7 +112,7 @@
 				}]
 			}, {
 				"id": "1",
-				"amount": "2",
+                                "amount": "2",
                                 "article_id" : 1,
 				"extra_ingredients": [{
 					"id": "3",
