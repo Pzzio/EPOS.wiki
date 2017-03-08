@@ -3,12 +3,8 @@
     * Request
         * Path: `*/*`
         * Method: `GET`
-        * Header:
-            * Content-Type: NOT `application/com.rosettis.pizzaservice`
     * Respone
         * Statuscode: `200` |`404`
-        * Header:
-            * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload: Single Page Static Content
    
 * List All Articles
