@@ -1,11 +1,11 @@
 # Kunde
 * Warenselektion
      * Artikel
-        * Artikel auflisten
-        * Artikel anzeigen
+        * Artikel auflisten [X]
+        * Artikel anzeigen [X]
         * Hinzufügen eines Artikels zum Warenkorb starten
         * Anzahl ändern
-        * Zutaten ändern Menü öffnen
+        * Zutaten ändern
         * Artikel zum Warenkorb hinzufügen abschließen
      * Artikel Zutaten
         * Zutaten ändern Menü
@@ -25,12 +25,11 @@
         * Lieferformular anzeigen
         * Lieferformular absenden
         * Lieferformular validieren
-        * Warnmeldung Lieferformular ungültig
         * Bestellung abbrechen
     * Zahlungsabwicklung
         * Zahlungsoptionen auflisten
         * Zahlungsoption wählen und bestätigen
-        * Onlinezahlung durchführen (additional payment module)
+        * Onlinezahlung durchführen (additional payment module) (discarded)
         * Zahlungsvorgang abbrechen
         * Zahlungsvorgang abschließen
         * Resultat des Zahlungsvorgangs darstellen
