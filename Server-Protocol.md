@@ -119,6 +119,7 @@
 				 "name":"Cheese",
 				 "thumb_img_url":"/ingredientimg/thumb/thumb_1.svg",
 				 "desc":"TEXT TEXT",
+                                 "price": 0.5,
 				 "tax_id":1
 			  },
 			  {
@@ -126,6 +127,7 @@
 				 "name":"Garlic",
 				 "thumb_img_url":"/ingredientimg/thumb/thumb_2.svg",
 				 "desc":"TEXT TEXT",
+                                 "price": 0.5,
 				 "tax_id":1
 			  },
 			  {
@@ -133,6 +135,7 @@
 				 "name":"Bacon",
 				 "thumb_img_url":"/ingredientimg/thumb/thumb_3.svg",
 				 "desc":"TEXT TEXT",
+                                 "price": 0.5,
 				 "tax_id":1
 			  },
 			  {
@@ -140,6 +143,7 @@
 				 "name":"Mais",
 				 "thumb_img_url":"/ingredientimg/thumb/thumb_4.svg",
 				 "desc":"TEXT TEXT",
+                                 "price": 0.5,
 				 "tax_id":1
 			  }
 		   ]
