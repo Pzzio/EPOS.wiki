@@ -1,5 +1,5 @@
 # Client Class
-* Start Page Loader `/`
+* Start Page Loader
     * Request
         * Path: `*/*`
         * Method: `GET`
@@ -14,89 +14,231 @@
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200`
+        * Statuscode: `200` | `500`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
         ```
-        {
-            "articles": [{
-                "id": "1234",
-                "thumb_img_url": "/pizzaimg/thumb/thumb_1234.svg",
-                "name": "Pizza XY"
-            }, {
-                "id": "1235",
-                "thumb_img_url": "/pizzaimg/thumb/thumb_1235.svg",
-                "name": "Pizza IO"
-            }]
-        }
+		{
+		   "articles":[
+			  {
+				 "id":0,
+				 "name":"Pizza Magherita",
+				 "img_url":"/pizzaimg/0.svg",
+				 "thumb_img_url":"/pizzaimg/thumb/0_thumb.svg",
+				 "desc":"TEXT TEXT",
+				 "base_ingredients":[
+					{
+					   "id":0
+					},
+					{
+					   "id":1
+					}
+				 ],
+				 "extra_ingredients":[
+					{
+					   "id":2
+					},
+					{
+					   "id":3
+					}
+				 ],
+				 "base_price":5,
+				 "tax_id":0
+			  },
+			  {
+				 "id":1,
+				 "name":"Pizza Salami",
+				 "img_url":"/pizzaimg/1.svg",
+				 "thumb_img_url":"/pizzaimg/thumb/1_thumb.svg",
+				 "desc":"TEXT TEXT",
+				 "base_ingredients":[
+					{
+					   "id":0
+					},
+					{
+					   "id":1
+					}
+				 ],
+				 "extra_ingredients":[
+					{
+					   "id":2
+					},
+					{
+					   "id":3
+					}
+				 ],
+				 "base_price":5,
+				 "tax_id":0
+			  },
+			  {
+				 "id":2,
+				 "name":"Pizza Terror",
+				 "img_url":"/pizzaimg/2.svg",
+				 "thumb_img_url":"/pizzaimg/thumb/2_thumb.svg",
+				 "desc":"TEXT TEXT",
+				 "base_ingredients":[
+					{
+					   "id":0
+					},
+					{
+					   "id":1
+					}
+				 ],
+				 "extra_ingredients":[
+					{
+					   "id":2
+					},
+					{
+					   "id":3
+					}
+				 ],
+				 "base_price":5,
+				 "tax_id":0
+			  }
+		   ]
+		}
         ```
 
-* Specific Article
+* List All Ingredients
     * Request
-        * Path: `/article/<id>`
+        * Path: `/ingredients`
         * Method: `GET`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200`
+        * Statuscode: `200` | `500`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
         ```
-        {
-            "id":0,
-            "name":"Pizza Magherita",
-            "img_url":"/pizzaimg/0.svg",
-            "thumb_img_url":"/pizzaimg/thumb/0_thumb.svg",
-            "desc":"TEXT TEXT",
-            "base_ingredients":[
-                {
-                    "id":0
-                },
-                {
-                    "id":1
-                }
-            ],
-            "extra_ingredients":[
-                {
-                    "id":2
-                },
-                {
-                    "id":3
-                }
-            ],
-            "base_price":5,
-            "tax_id":0
-        }
+		{
+		   "ingredients":[
+			  {
+				 "id":0,
+				 "name":"Cheese",
+				 "thumb_img_url":"/ingredientimg/thumb/thumb_1.svg",
+				 "desc":"TEXT TEXT",
+				 "tax_id":1
+			  },
+			  {
+				 "id":1,
+				 "name":"Garlic",
+				 "thumb_img_url":"/ingredientimg/thumb/thumb_2.svg",
+				 "desc":"TEXT TEXT",
+				 "tax_id":1
+			  },
+			  {
+				 "id":2,
+				 "name":"Bacon",
+				 "thumb_img_url":"/ingredientimg/thumb/thumb_3.svg",
+				 "desc":"TEXT TEXT",
+				 "tax_id":1
+			  },
+			  {
+				 "id":3,
+				 "name":"Mais",
+				 "thumb_img_url":"/ingredientimg/thumb/thumb_4.svg",
+				 "desc":"TEXT TEXT",
+				 "tax_id":1
+			  }
+		   ]
+		}
         ```
 
-* List Possible Extra Ingredients (actually nonsense)
+* List All Taxes
     * Request
-        * Path: `/article/<id>/ingredients`
+        * Path: `/taxes`
+        * Method: `GET`
+        * Header:w
+            * Content-Type: `application/com.rosettis.pizzaservice`
+    * Respone
+        * Statuscode: `200` | `500`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice`
+        * Payload:
+        ```
+		{
+		   "taxes":[
+			  {
+				 "id":0,
+				 "type":"VAT_Type_1",
+				 "amount":0.19
+			  },
+			  {
+				 "id":1,
+				 "type":"VAT_Type_2",
+				 "amount":0.07
+			  }
+		   ]
+		}
+        ```
+
+* List All Shipping Methods
+    * Request
+        * Path: `/shippingmethods`
         * Method: `GET`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200`
+        * Statuscode: `200` | `500`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
         ```
-        {
-            "extra_ingredients": [{
-                "id": "1",
-                "name": "Extra 1",
-                "price": "1",
-                "tax_id": "2"
-            }, {
-                "id": "2",
-                "name": "Extra 2",
-                "price": "1",
-                "tax_id": "2"
-            }]
-        }
+		{
+		   "order_methods":[
+			  {
+				 "id":0,
+				 "name":"Local Pickup"
+			  },
+			  {
+				 "id":1,
+				 "name":"Delivery"
+			  }
+		   ]
+		}
         ```
+
+* List All Payment Methods
+    * Request
+        * Path: `/paymentmethods`
+        * Method: `GET`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice`
+    * Respone
+        * Statuscode: `200` | `500`
+        * Header:
+            * Content-Type: `application/com.rosettis.pizzaservice`
+        * Payload:
+        ```
+		{
+		   "payment_methods":[
+			  {
+				 "id":0,
+				 "name":"PayPal",
+				 "location":"/payment/paypal"
+			  },
+			  {
+				 "id":1,
+				 "name":"SofortÃ¼berweisung",
+				 "location":"/payment/sofortueberweisung"
+			  },
+			  {
+				 "id":2,
+				 "name":"CCBill",
+				 "location":"/payment/ccbill"
+			  },
+			  {
+				 "id":3,
+				 "name":"100% FREE NO VIRUS GRATIS GRATUITO 100% LEGIT DOWNLOAD NOW!",
+				 "location":"/payment/free"
+			  }
+		   ]
+		}
+        ```
+
+
 * Checkout Cart 
     * Request
         * Path: `/cart/checkout`
@@ -136,118 +278,3 @@
         * Statuscode: `200` | `400` | `409` | `404`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
-        * Payload:
-            * On Success
-            ```
-            {
-                "articles": [{
-                    "id": "1",
-                    "pizzaId": "1234",
-                    "amount": "2",
-                    "base_price": "1.11",
-                    "tax": "0.19",
-                    "extra_ingredients": [{
-                        "id": "3",
-                        "name": "Extra 3",
-                        "price": "1",
-                        "tax": "0.07"
-                    }, {
-                        "id": "4",
-                        "name": "Extra 3",
-                        "price": "1.5",
-                        "tax": "0.07"
-                    }]
-                }, {
-                    "id": "2",
-                    "pizzaId": "1234",
-                    "amount": "2",
-                    "base_price": "1.40",
-                    "tax": "0.19",
-                    "extra_ingredients": [{
-                        "id": "3",
-                        "name": "Extra 3",
-                        "price": "1",
-                        "tax": "0.07"
-                    }, {
-                        "id": "4",
-                        "name": "Extra 3",
-                        "price": "1.5",
-                        "tax": "0.07"
-                    }]
-                }]
-            }
-            ```
-            * On Bad Request
-            ```
-            {
-                "error": "Article with Name: XYZ does not exist."
-            }
-            ```
-            
-* Payment Methods `/cart/methods`
-    * Request
-        * Path: `/cart/methods`
-        * Method: `GET`
-        * Header:
-            * Content-Type: `application/com.rosettis.pizzaservice`
-    * Respone
-        * Statuscode: `200`
-        * Header:
-            * Content-Type: `application/com.rosettis.pizzaservice`
-        * Payload:
-        ```
-        {
-            "payment_methods":[
-                {
-                    "id":0,
-                    "name":"PayPal",
-                    "location":"/payment/paypal"
-                },
-                {
-                    "id":1,
-                    "name":"Sofortüberweisung",
-                    "location":"/payment/sofortueberweisung"
-                },
-                {
-                    "id":2,
-                    "name":"CCBill",
-                    "location":"/payment/ccbill"
-                },
-                {
-                    "id":3,
-                    "name":"100% FREE NO VIRUS GRATIS GRATUITO 100% LEGIT DOWNLOAD NOW!",
-                    "location":"/payment/free"
-                }
-            ]
-        }
-        ```
-        
-* Order Methods `/cart/orders/methods`
-    * Request
-        * Path: `/payment/methods`
-        * Method: `GET`
-        * Header:
-            * Content-Type: `application/com.rosettis.pizzaservice`
-    * Respone
-        * Statuscode: `200`
-        * Header:
-            * Content-Type: `application/com.rosettis.pizzaservice`
-        * Payload:
-        ```
-        {
-            "order_methods":[
-                {
-                    "id":0,
-                    "name":"Local Order"
-                },
-                {
-                    "id":1,
-                    "name":"Telephone Order"
-                },
-                {
-                    "id":2,
-                    "name":"Online Order"
-                }
-            ]
-        }
-        ```
