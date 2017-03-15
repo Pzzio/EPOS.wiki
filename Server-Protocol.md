@@ -14,7 +14,7 @@
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200` | `500`
+        * Statuscode: `200` | `500` | `304`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
@@ -107,7 +107,7 @@
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200` | `500`
+        * Statuscode: `200` | `500` | `304`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
@@ -157,7 +157,7 @@
         * Header:w
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200` | `500`
+        * Statuscode: `200` | `500` | `304`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
@@ -185,7 +185,7 @@
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200` | `500`
+        * Statuscode: `200` | `500` | `304`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
@@ -211,7 +211,7 @@
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
     * Respone
-        * Statuscode: `200` | `500`
+        * Statuscode: `200` | `500` | `304`
         * Header:
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
