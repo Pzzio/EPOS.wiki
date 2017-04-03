@@ -9,7 +9,8 @@ Variablen:
 
 Cookie Format:
 
-ein Cookie wird vom Cookiemanager in folgender Form 	Gespeichert:
+ein Cookie wird vom Cookiemanager in folgender Form Gespeichert:
+
 Cookie = {„cookie_value“: wert ,“exp_date“: wert)
 „cookie_value“: ist die CookieID ist die selbe cookie ID welche auch der Client hat und an den Server schickt
 	
