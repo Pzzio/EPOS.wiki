@@ -15,32 +15,32 @@
 * Händischer HTTP Request (direkter Get/Post in der URI Leiste)
 ##Black Box Tests
 ###Funktionstests (Kunde)
-*Richtiges Laden der Website überall
-*Anzeigen aller Artikel
-*Anzeigen der Informationen zu einzelnen Artikeln
-*Hinzufügen des Artikels zum Warenkorb
-*Mehrfaches Hinzufügen des gleichen Artikels 
-*Anzeigen und Auswählen der Zusatzzutaten, Passen mögliche Zusatzzutaten zu Pizza
-*nachträgliches Entfernen der Zusatzzutat
-*Hinzufügen des geänderten Artikels (Korrektheit)
-*Einsehen des Warenkorbs, Änderung des Warenkorbs(Artikel entfernen oder ändern)
-*Änderungen vornehmen oder verwerfen
-*vollständiges Leeren des Warenkorbs
-*Bestellen und Bezahlen der Artikel
-*Ausgeben eines Fehlers bei Bestellung außerhalb der Öffnungszeiten
-*Bestätigung und Verarbeitung des Lieferformulars 
-*Möglichkeit Bestellung abbrechen
-*Bezahlungsvorgang: alle möglichen Zahlungsoptionen können ausgewählt werden
-*nur eine Zahlungsoption darf gewählt werden
-*Bestätigung der Zahlungsoption
-*korrekte Abwicklung der Zahlungsoption, nach Bezahlung Bestätigung senden
-*Abbrechen eines Zahlungsvorgangs
+* Richtiges Laden der Website überall
+* Anzeigen aller Artikel
+* Anzeigen der Informationen zu einzelnen Artikeln
+* Hinzufügen des Artikels zum Warenkorb
+* Mehrfaches Hinzufügen des gleichen Artikels 
+* Anzeigen und Auswählen der Zusatzzutaten, Passen mögliche Zusatzzutaten zu Pizza
+* nachträgliches Entfernen der Zusatzzutat
+* Hinzufügen des geänderten Artikels (Korrektheit)
+* Einsehen des Warenkorbs, Änderung des Warenkorbs(Artikel entfernen oder ändern)
+* Änderungen vornehmen oder verwerfen
+* vollständiges Leeren des Warenkorbs
+* Bestellen und Bezahlen der Artikel
+* Ausgeben eines Fehlers bei Bestellung außerhalb der Öffnungszeiten
+* Bestätigung und Verarbeitung des Lieferformulars 
+* Möglichkeit Bestellung abbrechen
+* Bezahlungsvorgang: alle möglichen Zahlungsoptionen können ausgewählt werden
+* nur eine Zahlungsoption darf gewählt werden
+* Bestätigung der Zahlungsoption
+* korrekte Abwicklung der Zahlungsoption, nach Bezahlung Bestätigung senden
+* Abbrechen eines Zahlungsvorgangs
 ###Stresstests
-*Tägliche Erstellung von Komplett Backup 1h nach Schließung
-*Authentifikationsinformationen(z.B.zu Paypal): Speicherung in symmetrisch verschlüsselten Datei auf Dateisystem
-*System muss max. 20h verfügbar sein
-*Verarbeitung 50 gleichzeitiger Aufrufe
-*Hinweis auf Belastung bei mehr als 50 parallelen Aufrufen
-*Richtiges Verhalten bei Abbruch der Eingabe der LIeferadresse
-*Testen des Lieferformulars auf richtige Eingabe
-*(50 gleichzeitige Abbrüche bei Bezahlungsvorgang,..)
+* Tägliche Erstellung von Komplett Backup 1h nach Schließung
+* Authentifikationsinformationen(z.B.zu Paypal): Speicherung in symmetrisch verschlüsselten Datei auf Dateisystem
+* System muss max. 20h verfügbar sein
+* Verarbeitung 50 gleichzeitiger Aufrufe
+* Hinweis auf Belastung bei mehr als 50 parallelen Aufrufen
+* Richtiges Verhalten bei Abbruch der Eingabe der LIeferadresse
+* Testen des Lieferformulars auf richtige Eingabe
+* (50 gleichzeitige Abbrüche bei Bezahlungsvorgang,..)
