@@ -13,8 +13,8 @@
 ## Security
 * Direkter Zugriff auf die Datenspeicher (JSON Files)
 * Händischer HTTP Request (direkter Get/Post in der URI Leiste)
-##Black Box Tests
-###Funktionstests (Kunde)
+## Black Box Tests
+### Funktionstests (Kunde)
 * Richtiges Laden der Website überall
 * Anzeigen aller Artikel
 * Anzeigen der Informationen zu einzelnen Artikeln
