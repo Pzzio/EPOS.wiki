@@ -9,10 +9,11 @@ Variablen:
 
 Cookie Format:
 
-	ein Cookie wird vom Cookiemanager in folgender Form 	Gespeichert:
-		Cookie = {„cookie_value“: wert ,“exp_date“: wert)
-		„cookie_value“ ist die CookieID ist die selbe cookie ID 		welche auch der Client hat und an den Server schickt
-		„exp_date“: wird nur serverseitig verwendet und in der 		Cookieliste gespeichert (wenn ein Cookie an den 				Cookiemanager übergeben wird ignoriert er das übergebene 		„exp_date“ beim einfügen wird ein neuer erzeugt und beim 		Vergleich gilt nur der wert des entsprechenden Cookies 		aus der 	Internen Cookieliste.
+ein Cookie wird vom Cookiemanager in folgender Form 	Gespeichert:
+Cookie = {„cookie_value“: wert ,“exp_date“: wert)
+„cookie_value“: ist die CookieID ist die selbe cookie ID welche auch der Client hat und an den Server schickt
+	
+„exp_date“: wird nur serverseitig verwendet und in der Cookieliste gespeichert (wenn ein Cookie an den Cookiemanager übergeben wird ignoriert er das übergebene „exp_date“ beim einfügen wird ein neuer erzeugt und beim 		Vergleich gilt nur der wert des entsprechenden Cookies 		aus der 	Internen Cookieliste.
 
 Idee:
 	es gibt eine Liste in der Alle Cookies gespeichert werden die  beantragt werden. Diese liste ist es auch die entscheidet ob der Cookie noch gültig ist oder nicht.
