@@ -251,32 +251,58 @@
             * Content-Type: `application/com.rosettis.pizzaservice`
         * Payload:
         ```
-        {
-            "articles": [{
-                "id": 0,
-                "article_id": 0,
-                "amount": 2,
-                "extra_ingredients": [{
-                    "id": "3",
-                    "amount": "2"
-                }, {
-                    "id": "4",
-                    "amount": "1"
-                }]
-            }, {
-                "id": "1",
-                "amount": "2",
-                "article_id" : 1,
-                "extra_ingredients": [{
-                    "id": "3",
-                    "amount": "2"
-                }, {
-                    "id": "4",
-                    "amount": "1"
-                }]
-            }],
-            "total_price": 123456 
-        }
+		{
+		   "customer":{
+			  "id":0,
+			  "type":"Person",
+			  "email":"jane-doe@xyz.edu",
+			  "first_name":"Jane",
+			  "last_name":"Doe",
+			  "telephone":"(425) 123-4567",
+			  "address":{
+				 "addressCountry":"US",
+				 "addressLocality":"Seattle",
+				 "addressRegion":"WA",
+				 "postalCode":"98052",
+				 "streetAddress":"20341 Whitworth Institute 405 N. Whitworth"
+			  }
+		   },
+		   "articles":[
+			  {
+				 "id":0,
+				 "article_id":0,
+				 "amount":2,
+				 "extra_ingredients":[
+					{
+					   "id":"3",
+					   "amount":"2"
+					},
+					{
+					   "id":"4",
+					   "amount":"1"
+					}
+				 ]
+			  },
+			  {
+				 "id":"1",
+				 "amount":"2",
+				 "article_id":1,
+				 "extra_ingredients":[
+					{
+					   "id":"3",
+					   "amount":"2"
+					},
+					{
+					   "id":"4",
+					   "amount":"1"
+					}
+				 ]
+			  }
+		   ],
+		   "total_price":123456,
+		   "payment_method_id":1,
+		   "order_method_id":2
+		}
         ```
     * Respone
         * Statuscode: `200` | `400` | `409` | `404`
