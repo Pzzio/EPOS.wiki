@@ -2,7 +2,7 @@
 * Direkter Zugriff auf Artikelseiten
 * Direkter Zugriff auf Checkout
 * Cart-Erzeugung
-## Checkout ### (Server Validation)
+## Checkout (Server Validation)
 * Checkout mit einer falschen Payload:
   * Anzahl (null, negativ)
   * Preise (null, weniger, mehr, negativ)
