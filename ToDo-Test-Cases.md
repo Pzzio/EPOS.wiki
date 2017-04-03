@@ -35,7 +35,7 @@
 * Bestätigung der Zahlungsoption
 * korrekte Abwicklung der Zahlungsoption, nach Bezahlung Bestätigung senden
 * Abbrechen eines Zahlungsvorgangs
-###Stresstests
+### Stresstests
 * Tägliche Erstellung von Komplett Backup 1h nach Schließung
 * Authentifikationsinformationen(z.B.zu Paypal): Speicherung in symmetrisch verschlüsselten Datei auf Dateisystem
 * System muss max. 20h verfügbar sein
