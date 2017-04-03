@@ -59,5 +59,12 @@ der Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergeb
 
 
 
+
+
+
+
+
+
+
 Bekannte Probleme:
 wenn der Browser keine Cookies Aktzeptiert beantragt und bekommt er jedes mal ein neues Cookie => er macht jedes mal eine neue Sesion auf => wenn die lebensdauer der cookies zu lange ist hat er dann ein problem weil diese eine Session alle 50 sessions braucht (und dan am ende selbst auch noch geblockt wird)
