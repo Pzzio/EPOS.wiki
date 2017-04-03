@@ -4,9 +4,9 @@
 * Cart-Erzeugung
 ## Checkout
 * Checkout mit einer falschen Payload:
-** Anzahl (null, negativ)
-** Preise (null, weniger, mehr, negativ)
-** Zusatzzutaten
+  * Anzahl (null, negativ)
+  * Preise (null, weniger, mehr, negativ)
+  * Zusatzzutaten
 ## Session Handling
 * Wie wird mit genau 50 offenen Sessions umgegangen
 * Wie wird mit mehr als 50 offenen Sessions umgegangen
