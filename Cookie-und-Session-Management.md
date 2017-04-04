@@ -33,8 +33,8 @@ Alle Cookies deren „exp_date“ überschritten ist werden dann aus der Liste e
 ### createnewCookie(self): 
 es wird ein neuer Cookie im richtigen Format zurückgegeben. Es wird ein zufälliger (derzeit Uhrzeit) wert als „cookie_value“ gesetzt. Und das „exp_date“ ist die aktuelle Uhrzeit + die cookie_livespan
 
-## zum erzeugen eines Cookies mit bestimmtem „cookie_value“:
-## createCookiewithValue(self,cookieValue): 
+### zum erzeugen eines Cookies mit bestimmtem „cookie_value“:
+### createCookiewithValue(self,cookieValue): 
 es wird ein Cookie im 	richtigen Format erzeugt jedoch wird cookieValue als „cookie_value“ gesetzt. Und das „exp_date“ ist die aktuelle Uhrzeit + die cookie_livespan
 
 
