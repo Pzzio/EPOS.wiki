@@ -1,13 +1,13 @@
-Cookies
+# Cookies
 
-Variablen:
-	cookie_livespan:l
-		Anzahl in Sekunden die ein Cookie gültig bleibt
-	cookie_anzahl_limit:
-		maximale Anzahl an Cookies die Akzeptiert werden
+## Variablen:
+### cookie_livespan:
+Anzahl in Sekunden die ein Cookie gültig bleibt
+### cookie_anzahl_limit:
+maximale Anzahl an Cookies die Akzeptiert werden
 
 
-Cookie Format:
+## Cookie Format:
 
 ein Cookie wird vom Cookiemanager in folgender Form Gespeichert:
 
