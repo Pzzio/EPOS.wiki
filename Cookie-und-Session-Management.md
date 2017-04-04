@@ -72,13 +72,17 @@ somit kann es sein das ein Thread mehrere anfragen abarbeitet während andere ga
 
 ### die Jobs
 ein Job enthält die folgenden Informationen:
-*jobbeschreibung
+* jobbeschreibung: 
+
 die Jobbeschreibung sagt aus für welche aktion der Job steht
-*cookie
+* cookie: 
+
 der Job enthält auch den Cookie für welchen die Aktion ausgeführt werden soll
-*returnwert
+* returnwert: 
+
 da Python Variablen als ByRef übergibt hat so die methode welche den Job in die Quere einführt wieder zugriff auf den Returnwert.
-*instanz
+* instanz: 
+
 enthält den Cookiemanager
 
 ### Liste der Jobbeschreibungen
@@ -86,7 +90,9 @@ enthält den Cookiemanager
 * COOKIE_REFRESH
 * COOKIE_VALIDATE
 
-
+### querryabarbeiten
+diese Funktion nimt jeden Job aus der Quere und ruft abhängig von der im Job gespeicherten Jobbeschreibung die entsprechende funktion in der instanz gespeicherterten Instanz des Jobmanagers aus.
+der returnwert der methode wird in die Variable "returnwert" des Jobs gespeichert.
 
 
 
