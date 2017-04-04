@@ -70,6 +70,11 @@ somit kann es sein das ein Thread mehrere anfragen abarbeitet während andere ga
 
 ## Technische Deteils
 
+### zu beachten:
+
+wenn ein Job in die Quere gegeben wird ist er garantiert abgearbeitet sobald querryabarbeiten() aufgerufen worden ist.
+der returnwert ist im job in der variable "returnwert" gespeichert und kann anschließend so abgerufen werden.
+
 ### die Jobs
 ein Job enthält die folgenden Informationen:
 * jobbeschreibung: 
@@ -80,7 +85,7 @@ die Jobbeschreibung sagt aus für welche aktion der Job steht
 der Job enthält auch den Cookie für welchen die Aktion ausgeführt werden soll
 * returnwert: 
 
-da Python Variablen als ByRef übergibt hat so die methode welche den Job in die Quere einführt wieder zugriff auf den Returnwert.
+hier wird der returnwert der methode für die der Job steht gespeichert. Die methode welchen den Job erzeugt hat kann durch das abrufen dieser variable den returnwert erhalten.
 * instanz: 
 
 enthält den Cookiemanager
