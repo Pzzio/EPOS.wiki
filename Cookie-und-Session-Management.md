@@ -58,7 +58,33 @@ der Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergeb
 
 
 
+# Job System
 
+## Idee
+### Problem:
+jede anfrage des Clienten wird in einem eigenen Thread abgearbeitet. All diese Threads müssen jedoch auf die selbe Cookie Liste zugreifen. die könnte zu falschem verhalten führen
+### Lösungsansatz
+Es wird ein Job system unter zuhilfenahme der Quere (welche Python mitliefert) implementiert.
+Jede anfrage des Clienten fügt einen Job (Token) in eine Quere ein. die Quere garantiert das sie zwischen allen Threads Synchron ist (Monitor). Jeder Thread versucht anschließend die gesamte Quere abzuarbeiten.
+somit kann es sein das ein Thread mehrere anfragen abarbeitet während andere garkeine bearbeiten müssen.
+
+## Technische Deteils
+
+### die Jobs
+ein Job enthält die folgenden Informationen:
+*jobbeschreibung
+die Jobbeschreibung sagt aus für welche aktion der Job steht
+*cookie
+der Job enthält auch den Cookie für welchen die Aktion ausgeführt werden soll
+*returnwert
+da Python Variablen als ByRef übergibt hat so die methode welche den Job in die Quere einführt wieder zugriff auf den Returnwert.
+*instanz
+enthält den Cookiemanager
+
+### Liste der Jobbeschreibungen
+* NEUES_COOKIE_EINFUEGEN
+* COOKIE_REFRESH
+* COOKIE_VALIDATE
 
 
 
