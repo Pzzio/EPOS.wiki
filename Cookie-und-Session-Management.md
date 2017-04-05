@@ -3,6 +3,10 @@
 ## Variablen:
 ### cookie_livespan:
 Anzahl in Sekunden die ein Cookie gültig bleibt
+
+###cookie_livespan_verkuertz = 30
+die verkürzte lebensdauer die ein cookie beim erstmaligen erstellen bekommt in sekunden (Default 30s)
+    
 ### cookie_anzahl_limit:
 maximale Anzahl an Cookies die Akzeptiert werden
 
@@ -47,7 +51,7 @@ wie der Name bereits sagt wird der übergebene Cookie (muss im richtigen Format 
 Falls kein Platz mehr in der Liste ist (definiert als Länge der liste >=  cookie_anzahl_limit) wird einmal _inlisteaufreumen aufgerufen.
 Dann wird erneut versucht das Cookie einzufügen. Wenn kein cookie entfernt wurde (also Länge der liste immer noch >= cookie_anzahl_limit) wird der Cookie nicht in die Liste eingefügt und Falls zurückgegeben.
 Um Rechenleistung zu sparen gibt es eine Begrenzung wann _inlisteaufreumen aufgerufen wird. 
-Hierzu speichert der Cookiemanager einen Timestamp ab wann der nächste Cookie frühestens ablaufen wir. Erst wenn dieser Timestamp  erreicht ist wird erneut _inlisteaufreumen aufgerufen (_inlisteaufreumen setzt dann einen neuen Timestamp).
+Hierzu speichert der Cookiemanager einen Timestamp ab wann der nächste Cookie frühestens ablaufen wir. Erst wenn dieser Timestamp  erreicht ist wird erneut _inlisteaufreumen aufgerufen (_inlisteaufreumen setzt dann einen neuen Timestamp). Neu erstellte Cookies haben eine kürzere Lebensdauer als Cookies welche Refresht werden (nutzt cookie_livespan_verkuertz)
 
 ### refreshCookie(self,cookie)
 der Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergebene Cookie bekommt ein neues „exp_date“ nämlich die Aktuelle Uhrzeit + cookie_livespan. Dann wird True zurückgegeben
@@ -109,3 +113,4 @@ diese Funktion implementiert eine Semaphore. um zu garantieren das ein Prozess d
 
 # Bekannte Probleme:
 wenn der Browser keine Cookies Aktzeptiert beantragt und bekommt er jedes mal ein neues Cookie => er macht jedes mal eine neue Sesion auf => wenn die lebensdauer der cookies zu lange ist hat er dann ein problem weil diese eine Session alle 50 sessions braucht (und dan am ende selbst auch noch geblockt wird)
+Wird umgangen indem neu erstellte Cookies eine kürzere Lebensdauer haben. die längere Lebensdauer wird erst mit dem ersten Refresh zugesagt. => Sessions die Keine Cookeis aktzeptieren haben jedesmal nur kurzlebrige Cookies => dadurch aber auch ein kürzeres Time out.
