@@ -96,8 +96,9 @@ enthält den Cookiemanager
 * COOKIE_VALIDATE
 
 ### querryabarbeiten
-diese Funktion nimt jeden Job aus der Quere und ruft abhängig von der im Job gespeicherten Jobbeschreibung die entsprechende funktion in der instanz gespeicherterten Instanz des Jobmanagers aus.
+diese Funktion nimt jeden Job aus der Queue und ruft abhängig von der im Job gespeicherten Jobbeschreibung die entsprechende funktion in der instanz gespeicherterten Instanz des Jobmanagers aus.
 der returnwert der methode wird in die Variable "returnwert" des Jobs gespeichert.
+diese Funktion implementiert eine Semaphore. um zu garantieren das ein Prozess die gesamte queue abarbeitet und alle danachkommenden aufrufe ebenfals warten bis diese erste Fertig ist.
 
 
 
