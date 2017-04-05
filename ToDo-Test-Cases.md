@@ -44,3 +44,10 @@
 * Richtiges Verhalten bei Abbruch der Eingabe der LIeferadresse
 * Testen des Lieferformulars auf richtige Eingabe
 * (50 gleichzeitige Abbrüche bei Bezahlungsvorgang,..)
+### JS Unit Test
+* Initialisierung der Seite
+* fehlerfreier Aufruf aller Seiten
+* Einfügen einer Pizza in den Warenkorb
+* Einfügen aller Pizzen in den Warenkorb
+* Einfügen von 1000 zufälligen Pizzen in den Warenkorb
+* Leeren des Warenkorbes
