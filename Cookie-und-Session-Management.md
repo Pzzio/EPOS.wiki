@@ -31,6 +31,8 @@ Cookies bleiben in der Liste bis sie wieder Gelöscht werden.
 Gelöscht wird ein Cookie nur von der Funktion _inlisteaufreumen(self) welche wiederum dann aufgerufen wird wenn ein neuer Cookie in die Liste eingefügt werden soll, jedoch bereits die maximale Anzahl an cookies in der Liste ist.
 Alle Cookies deren „exp_date“ überschritten ist werden dann aus der Liste entfernt.
 
+Die Cookies Stellen somit die Sessions dar. beim erhalt einer anfrage vom Clienten wird geprüft ob der Cookie der mitgegeben wurde gültig ist oder nicht. sollte kein Cookie mitgeliefert werden / der Cookie nicht mehr gültig sein wird versucht ein neuer Cookie zu erstellen. falls dies jedoch auch nicht geht weil die Liste inzwischen foll ist dann wird ein fehler ausgegeben und die anfrage nicht bearbeitet.
+
 
 ## Zum erstellen eines Cookies im Korrekten Format existieren 2 Funktionen:
 ### zum erzeugen eines komplett neuen Cookies:
