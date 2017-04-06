@@ -18,6 +18,7 @@
     * Entwicklungsumgebungen
     * Debugging Tools
     * Browser
+    * notVue.js
     * ordnerstrukturen (client, server, bilder, js)
 4. Aufbau website
     * startseite
@@ -37,6 +38,47 @@
 8. Inbetriebnahme
 
 # TODO
+
+# 3. Intrastruktur
+
+## notVue.js
+Nach dem bestehenden Pflichtenheft war geplant vue.js zur Implementierung eines dynamischen DOMs zu verwenden. Da es gilt bei der Implementierung der Website keine Frameworks zu verwenden, wurde die Entscheidung getroffen, die Kern-Funktionalität von vue.js in einer eigenen Bibliothek zur Verfügung zu stellen - **notVue.js**. 
+
+Ziel dabei war es die Entwicklung von UI und JS Logik zu trennen, damit die Parteien nicht den Code der anderen kennen müssen um dynamische Inhalte darzustellen.
+
+### notVue Objekt
+Alle dynamischen Elemente und Daten der Website werden somit in einem zentralen notVue Objekt gespeichert
+Ein Objekt mit Beispieldaten könnte wie folgt aussehen:
+
+```
+var notVue = new notVue({
+    el: '#el',
+    data: {
+        cost: 50,
+        input: 'Fill me'
+    }
+});
+```
+
+### Variablen ersetzen
+So kann z.B. eine Variable "cost" im JavaScript erstellt und befüllt werden. Wenn im HTML Code ein Text mit der Formatierung {{cost}} vorkommt, kann dieser mit einem Aufruf von replaceVarsInDOM() durch den Inhalt der Variable ersetzt werden.
+
+`<h1>Dynamischer Inhalt: {{cost}}</h1>`
+
+wird somit während der Laufzeit zu
+
+`<h1>Dynamischer Inhalt: 50.0</h1>`
+
+Dies soll das Erstellen von dynamischem Inhalt vereinfachen, ohne tiefere JavaScript Kenntnisse zu erfordern.
+Zudem wird die Wartbarkeit des HTML Codes erhöht, da alle dynamischen Elemente schon in diesem erkennbar sind.
+Logik findet sich ausschließlich in den JavaScript Dateien wieder.
+
+### Dynamische Input Felder
+Damit die input Felder der Anwendung automatisch die JS Variablen verändern können, ohne dafür eigene (ggf. fehleranfällige) Logik zu implementieren, besitzt notVue.js die Möglichkeit diesen "nv-model" Attribute zu geben.
+
+Um beispielsweise in eine Variable "cost" im JavaScript zu schreiben, kann man ein input Feld wie folgt anlegen:
+
+`<input nv-model="cost"></input>`
 
 # 4. Aufbau der Seite
 Die Seite ist als eine Single Page Application (SPA) implementiert, was bedeutet, dass die Seite nicht aus statischen HTML Seiten aufgebaut ist, sondern dynamisch generiert wird.
