@@ -51,7 +51,7 @@ Alle dynamischen Elemente und Daten der Website werden somit in einem zentralen 
 
 Ein Objekt mit Beispieldaten könnte wie folgt aussehen:
 
-```
+```JavaScript
 var notVue = new notVue({
     el: '#el',
     data: {
@@ -64,11 +64,15 @@ var notVue = new notVue({
 ### Variablen ersetzen
 So kann z.B. eine Variable "cost" im JavaScript erstellt und befüllt werden. Wenn im HTML Code ein Text mit der Formatierung {{cost}} vorkommt, kann dieser mit einem Aufruf von replaceVarsInDOM() durch den Inhalt der Variable ersetzt werden.
 
-`<h1>Dynamischer Inhalt: {{cost}}</h1>`
+```HTML
+<h1>Dynamischer Inhalt: {{cost}}</h1>
+```
 
 wird somit während der Laufzeit zu
 
-`<h1>Dynamischer Inhalt: 50.0</h1>`
+```HTML
+<h1>Dynamischer Inhalt: 50.0</h1>
+```
 
 Dies soll das Erstellen von dynamischem Inhalt vereinfachen, ohne tiefere JavaScript Kenntnisse zu erfordern.
 Zudem wird die Wartbarkeit des HTML Codes erhöht, da alle dynamischen Elemente schon in diesem erkennbar sind.
@@ -79,7 +83,9 @@ Damit die input Felder der Anwendung automatisch die JS Variablen verändern kö
 
 Um beispielsweise in eine Variable "cost" im JavaScript zu schreiben, kann man ein input Feld wie folgt anlegen:
 
-`<input nv-model="cost"></input>`
+```HTML
+<input nv-model="cost"></input>
+```
 
 # 4. Aufbau der Seite
 Die Seite ist als eine Single Page Application (SPA) implementiert, was bedeutet, dass die Seite nicht aus statischen HTML Seiten aufgebaut ist, sondern dynamisch generiert wird.
