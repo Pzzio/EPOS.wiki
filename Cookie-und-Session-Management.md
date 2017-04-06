@@ -83,23 +83,23 @@ Somit kann es sein, dass ein Thread mehrere Anfragen abarbeitet, während andere
 
 ### zu beachten:
 
-wenn ein Job in die Queue gegeben wird, ist er garantiert abgearbeitet sobald **queryabarbeiten()** aufgerufen worden ist.
-der Rückgabewert ist im Job in der Variable *"returnwert"* gespeichert und kann anschließend so abgerufen werden.
+wenn ein Job in die Queue gegeben wird, ist er garantiert abgearbeitet sobald **process_jobs()** aufgerufen worden ist.
+der Rückgabewert ist im Job in der Variable *"return_value"* gespeichert und kann anschließend so abgerufen werden.
 
 ### die Jobs
 ein Job enthält die folgenden Informationen:
-* Jobbeschreibung: 
+* job_description: 
 
 die Jobbeschreibung sagt aus, für welche Aktion der Job steht
 * cookie: 
 
 der Job enthält auch den Cookie, für welchen die Aktion ausgeführt werden soll
-* Rückgabewert ("returnwert"): 
+* return_value ("returnwert"): 
 
 Hier wird der Rückgabewert der Methode, für die der Job steht, gespeichert. Die Methode, welchen den Job erzeugt hat, kann durch das Abrufen dieser Variable den Rückgabewert erhalten.
-* Instanz: 
+* instance: 
 
-enthält den Cookiemanager
+enthält den CookieManager
 
 ### Liste der Jobbeschreibungen
 * NEUES_COOKIE_EINFUEGEN
@@ -107,8 +107,8 @@ enthält den Cookiemanager
 * COOKIE_VALIDATE
 
 ### process_jobs()
-Diese Funktion nimmt jeden Job aus der Queue und ruft, abhängig von der im Job gespeicherten Jobbeschreibung, die entsprechende Funktion in der gespeicherten Instanz des Jobmanagers aus.
-Der Rückgabewert der Methode wird in die Variable *"returnwert"* des Jobs gespeichert.
+Diese Funktion nimmt jeden Job aus der Queue und ruft, abhängig von der im Job gespeicherten Jobbeschreibung, die entsprechende Funktion in der gespeicherten Instanz des CookieManagers aus.
+Der Rückgabewert der Methode wird in die Variable *"return_value"* des Jobs gespeichert.
 Diese Funktion implementiert einen Semaphor, um zu garantieren, dass ein Prozess die gesamte Queue abarbeitet und alle darauffolgenden Aufrufe ebenfalls warten, bis diese erste fertig ist.
 
 
