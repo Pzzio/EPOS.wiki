@@ -52,3 +52,13 @@ Wenn man auf das Bild klickt, öffnet sich die zugehörige Detailansicht des Art
 ## Artikel-Ansicht (Article View Screen)
 Nachdem ein bestimmter Artikel aus der Gesamtübersicht ausgewählt wurde, öffnet sich die Detailansicht. Diese beinhaltet nochmals das Bild der Pizza, ihren Namen, ihren Preis, eine Beschreibung und eine Auswahl an verfügbaren Extrazutaten.
 Es kann eine Auswahl an Extrazutaten per Checkboxes getroffen werden und die Pizza zum Warenkorb hinzugefügt werden. Sobald dies getan wurde, setzt sich die Auswahl der Extrazutaten zurück und der Vorgang kann von vorne begonnen werden. Alternativ kann man auch über den "Zurück" Knopf zur Artikelübersicht zurückkehren.
+
+## Warenkorb
+Der Warenkorb bietet eine Ausnahme zu den restlichen Ansichten, da er nicht über eine eigene Seite verfügt, sondern lediglich ein überlappendes Fenster ist. Der Warenkorb öffnet sich sobald man den Knopf rechts oben klickt.
+Das erscheinende Fenster bietet eine Übersicht über alle bisher zum Warenkorb hinzugefügten Pizzen, ihren jeweiligen Extrazutaten, der Anzahl und der resultierenden Preise.
+In jeder Zeile gibt es einen Knopf, der einen Artikel aus der entsprechenden Zeile entfernt. Am Kopf des Warenkorbes findet sich ein Knopf, der alle Artikel aus dem Warenkorb entfernt.
+Des Weiteren gibt es darüber eine Knopf, der dann den Checkout Screen öffnet.
+
+## Bestellung abschließen (Checkout Screen)
+Auf diesem Screen findet sich ein Eingabeformular, welches dazu dient, die persönlichen Daten eines Nutzers aufzunehmen, damit dieser die Bestellung erfolgreich abschließen kann.
+Die meisten Felder sind notwendig (lassen keinen unausgefüllten Abschluss zu) und verlangen ein vorgegebenes Format.
