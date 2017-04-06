@@ -4,8 +4,8 @@
 ### cookie_livespan:
 Anzahl in Sekunden die ein Cookie gültig bleibt
 
-###cookie_livespan_verkuertz = 30
-die verkürzte lebensdauer die ein cookie beim erstmaligen erstellen bekommt in sekunden (Default 30s)
+### cookie_livespan_verkuerzt = 30
+die verkürzte Lebensdauer die ein cookie beim erstmaligen erstellen bekommt in Sekunden (Default 30s)
     
 ### cookie_anzahl_limit:
 maximale Anzahl an Cookies die Akzeptiert werden
