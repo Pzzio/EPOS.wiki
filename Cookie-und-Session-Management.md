@@ -2,65 +2,65 @@
 
 ## Variablen:
 ### cookie_livespan:
-Anzahl in Sekunden die ein Cookie gültig bleibt
+Anzahl in Sekunden, die ein Cookie gültig bleibt
 
 ### cookie_livespan_verkuerzt = 30
-die verkürzte Lebensdauer die ein cookie beim erstmaligen erstellen bekommt in Sekunden (Default 30s)
+die verkürzte Lebensdauer, die ein Cookie beim erstmaligen Erstellen bekommt in Sekunden (Default 30s)
     
 ### cookie_anzahl_limit:
-maximale Anzahl an Cookies die Akzeptiert werden
+maximale Anzahl an Cookies, die akzeptiert werden
 
 
 ## Cookie Format:
 
-ein Cookie wird vom Cookiemanager in folgender Form Gespeichert:
+ein Cookie wird vom Cookiemanager in folgender Form gespeichert:
 
 Cookie = {„cookie_value“: wert ,“exp_date“: wert)
 
 ### „cookie_value“: 
-ist die CookieID ist die selbe cookie ID welche auch der Client hat und an den Server schickt
+ist die CookieID; ist dieselbe Cookie ID, welche auch der Client hat und an den Server schickt
 	
 ### „exp_date“: 
-wird nur serverseitig verwendet und in der Cookieliste gespeichert (wenn ein Cookie an den Cookiemanager übergeben wird ignoriert er das übergebene „exp_date“ beim einfügen wird ein neuer erzeugt und beim Vergleich gilt nur der wert des entsprechenden Cookies aus der Internen Cookieliste.
+wird nur serverseitig verwendet und in der Cookieliste gespeichert (wenn ein Cookie an den Cookiemanager übergeben wird, ignoriert er das übergebene „exp_date“. Beim Einfügen wird ein Neuer erzeugt und beim Vergleich gilt nur der Wert des entsprechenden Cookies aus der internen Cookieliste.
 
 ## Idee:
-es gibt eine Liste in der Alle Cookies gespeichert werden die  beantragt werden. Diese liste ist es auch die Entscheidet ob der Cookie noch gültig ist oder nicht.
+es gibt eine Liste, in der alle Cookies gespeichert werden, die beantragt werden. Diese Liste ist es auch, die entscheidet, ob der Cookie noch gültig ist oder nicht.
 
-Cookies bleiben in der Liste bis sie wieder Gelöscht werden.
+Cookies bleiben in der Liste, bis sie wieder gelöscht werden.
 
-Gelöscht wird ein Cookie nur von der Funktion _inlisteaufreumen(self) welche wiederum dann aufgerufen wird wenn ein neuer Cookie in die Liste eingefügt werden soll, jedoch bereits die maximale Anzahl an cookies in der Liste ist.
-Alle Cookies deren „exp_date“ überschritten ist werden dann aus der Liste entfernt.
+Gelöscht wird ein Cookie nur von der Funktion _inlisteaufraeumen(self), welche wiederum dann aufgerufen wird, wenn ein neuer Cookie in die Liste eingefügt werden soll, jedoch bereits die maximale Anzahl an Cookies in der Liste ist.
+Alle Cookies, deren „exp_date“ überschritten ist, werden dann aus der Liste entfernt.
 
-Die Cookies Stellen somit die Sessions dar. beim erhalt einer anfrage vom Clienten wird geprüft ob der Cookie der mitgegeben wurde gültig ist oder nicht. sollte kein Cookie mitgeliefert werden / der Cookie nicht mehr gültig sein wird versucht ein neuer Cookie zu erstellen. falls dies jedoch auch nicht geht weil die Liste inzwischen foll ist dann wird ein fehler ausgegeben und die anfrage nicht bearbeitet.
+Die Cookies stellen somit die Sessions dar. Beim Erhalt einer Anfrage vom Clienten wird geprüft, ob der mitgegebene Cookie gültig ist oder nicht. Sollte kein Cookie mitgeliefert werden / der Cookie nicht mehr gültig sein, wird versucht, einen neuen Cookie zu erstellen. Falls der Versuch scheitert, weil die Liste inzwischen voll ist, wird ein Fehler ausgegeben und die Anfrage nicht bearbeitet.
 
 
-## Zum erstellen eines Cookies im Korrekten Format existieren 2 Funktionen:
-### zum erzeugen eines komplett neuen Cookies:
+## Zum Erstellen eines Cookies im korrekten Format existieren 2 Funktionen:
+### zum Erzeugen eines komplett neuen Cookies:
 ### createnewCookie(self): 
-es wird ein neuer Cookie im richtigen Format zurückgegeben. Es wird ein zufälliger (derzeit Uhrzeit) wert als „cookie_value“ gesetzt. Und das „exp_date“ ist die aktuelle Uhrzeit + die cookie_livespan
+es wird ein neuer Cookie im richtigen Format zurückgegeben. Es wird ein zufälliger Wert(derzeit Uhrzeit) als „cookie_value“ gesetzt. Für „exp_date“ wird die aktuelle Uhrzeit + die cookie_livespan gesetzt.
 
-### zum erzeugen eines Cookies mit bestimmtem „cookie_value“:
+### zum Erzeugen eines Cookies mit bestimmtem „cookie_value“:
 ### createCookiewithValue(self,cookieValue): 
-es wird ein Cookie im 	richtigen Format erzeugt jedoch wird cookieValue als „cookie_value“ gesetzt. Und das „exp_date“ ist die aktuelle Uhrzeit + die cookie_livespan
+es wird ein Cookie im richtigen Format erzeugt, jedoch wird cookieValue als „cookie_value“ gesetzt. Für „exp_date“ wird die aktuelle Uhrzeit + die cookie_livespan gesetzt.
 
 
-## Für die Interaktion Stehen 3 Methoden zur Verfügung
-alle drei Methoden Implementieren das Job System um gleichzeitigen zugriff auf die Cookieliste zu verhindern und Testen entsprechend auch ob der Cookie überhaupt in der Liste ist / noch nicht darin ist.
+## Für die Interaktion stehen 3 Methoden zur Verfügung:
+alle drei Methoden implementieren das Job System, um gleichzeitigen Zugriff auf die Cookieliste zu verhindern und testen entsprechend auch, ob der Cookie überhaupt in der Liste ist / noch nicht darin ist.
 
 
 ### insertNewCookie(self,cookie)
-wie der Name bereits sagt wird der übergebene Cookie (muss im richtigen Format vorliegen) in die Cookieliste eingefügt. Dazu wird erst überprüft ob noch platz in der Liste ist. Ist dies der Fall wird der Cookie in die Liste eingefügt und True zurückgegeben.
-Falls kein Platz mehr in der Liste ist (definiert als Länge der liste >=  cookie_anzahl_limit) wird einmal _inlisteaufreumen aufgerufen.
-Dann wird erneut versucht das Cookie einzufügen. Wenn kein cookie entfernt wurde (also Länge der liste immer noch >= cookie_anzahl_limit) wird der Cookie nicht in die Liste eingefügt und Falls zurückgegeben.
-Um Rechenleistung zu sparen gibt es eine Begrenzung wann _inlisteaufreumen aufgerufen wird. 
-Hierzu speichert der Cookiemanager einen Timestamp ab wann der nächste Cookie frühestens ablaufen wir. Erst wenn dieser Timestamp  erreicht ist wird erneut _inlisteaufreumen aufgerufen (_inlisteaufreumen setzt dann einen neuen Timestamp). Neu erstellte Cookies haben eine kürzere Lebensdauer als Cookies welche Refresht werden (nutzt cookie_livespan_verkuertz)
+Der übergebene Cookie (muss im richtigen Format vorliegen) wird in die Cookieliste eingefügt. Dazu wird erst überprüft, ob noch Platz in der Liste ist. Ist dies der Fall, wird er in die Liste eingefügt und **True** zurückgegeben.
+Falls kein Platz mehr in der Liste ist (definiert als *Länge der liste >=  cookie_anzahl_limit*) wird einmal **_inlisteaufreumen** aufgerufen.
+Dann wird erneut versucht, den Cookie einzufügen. Wenn kein Cookie nach dem Aufruf entfernt wurde (d.h. immer noch *Länge der Liste >= cookie_anzahl_limit*) wird der Cookie nicht in die Liste eingefügt und **False** zurückgegeben.
+Um Rechenleistung zu sparen, gibt es eine Begrenzung, wann **_inlisteaufreumen** aufgerufen wird. 
+Hierzu speichert der Cookiemanager einen Timestamp ab, wann der nächste Cookie frühestens ablaufen wird. Erst wenn dieser Timestamp erreicht ist, wird erneut **_inlisteaufreumen** aufgerufen (_inlisteaufreumen setzt dann einen neuen Timestamp). Neu erstellte Cookies haben eine kürzere Lebensdauer als diejenigen Cookies, welche refresht werden (nutzt **cookie_livespan_verkuerzt**)
 
 ### refreshCookie(self,cookie)
-der Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergebene Cookie bekommt ein neues „exp_date“ nämlich die Aktuelle Uhrzeit + cookie_livespan. Dann wird True zurückgegeben
-Falls der Cookie nicht in der Cookieliste ist wird versucht den Cookie in die Liste einzufügen (siehe insertNewCookie) es wird dann das Ergebnis dieses Methodenaufrufes zurückgegeben.
+Derjenige Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergebene Cookie, bekommt ein neues „exp_date“ gesetzt, bestehend aus der Aktuelle Uhrzeit + cookie_livespan. Dabei wird True zurückgegeben.
+Falls der Cookie nicht in der Cookieliste ist, wird versucht, den Cookie in die Liste einzufügen (siehe insertNewCookie).Es wird dann das Ergebnis dieses Methodenaufrufes zurückgegeben.
 
 ### testCookie(self,cookie)
-der Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergebene Cookie wird hinsichtlich des „exp_date“‘s untersucht. Dabei wird getestet ob das „exp_date“ schon erreicht wurde. Falls noch nicht wird True zurückgegeben. Falls es schon erreicht ist wird versucht ein refresh aufzurufen. Das Ergebnis dieses aufrufs wird dann zurückgegeben. (siehe refreshCookie)
+Derjenige Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergebene Cookie, wird hinsichtlich des „exp_date“‘s untersucht. Dabei wird getestet, ob das „exp_date“ schon erreicht wurde. Falls dies nicht zutrifft, wird *True* zurückgegeben. Falls „exp_date“ bereits erreicht wurde, wird versucht, ein Refresh aufzurufen. Das Ergebnis dieses Aufrufs wird dann zurückgegeben. (siehe **refreshCookie(...)**)
 
 
 
@@ -68,31 +68,31 @@ der Cookie in der Cookieliste mit dem selben „cookie_value“ wie der übergeb
 
 ## Idee
 ### Problem:
-jede anfrage des Clienten wird in einem eigenen Thread abgearbeitet. All diese Threads müssen jedoch auf die selbe Cookie Liste zugreifen. die könnte zu falschem verhalten führen
+Jede Anfrage des Clienten wird in einem eigenen Thread abgearbeitet. All diese Threads müssen jedoch auf dieselbe Cookie Liste zugreifen. Dies könnte zu falschem Verhalten führen.
 ### Lösungsansatz
-Es wird ein Job system unter zuhilfenahme der Quere (welche Python mitliefert) implementiert.
-Jede anfrage des Clienten fügt einen Job (Token) in eine Quere ein. die Quere garantiert das sie zwischen allen Threads Synchron ist (Monitor). Jeder Thread versucht anschließend die gesamte Quere abzuarbeiten.
-somit kann es sein das ein Thread mehrere anfragen abarbeitet während andere garkeine bearbeiten müssen.
+Es wird ein Job System unter Zuhilfenahme der Quere (von Python mitliefert) implementiert.
+Jede Anfrage des Clienten fügt einen Job (Token) in eine Quere ein. Die Quere garantiert, dass sie zwischen allen Threads synchron ist (Monitor-Prinzip). Jeder Thread versucht anschließend, die gesamte Quere abzuarbeiten.
+Somit kann es sein, dass ein Thread mehrere Anfragen abarbeitet, während andere gar keine bearbeiten müssen.
 
-## Technische Deteils
+## Technische Details
 
 ### zu beachten:
 
-wenn ein Job in die Quere gegeben wird ist er garantiert abgearbeitet sobald querryabarbeiten() aufgerufen worden ist.
-der returnwert ist im job in der variable "returnwert" gespeichert und kann anschließend so abgerufen werden.
+wenn ein Job in die Quere gegeben wird, ist er garantiert abgearbeitet sobald **querryabarbeiten()** aufgerufen worden ist.
+der Rückgabewert ist im Job in der Variable *"returnwert"* gespeichert und kann anschließend so abgerufen werden.
 
 ### die Jobs
 ein Job enthält die folgenden Informationen:
-* jobbeschreibung: 
+* Jobbeschreibung: 
 
-die Jobbeschreibung sagt aus für welche aktion der Job steht
+die Jobbeschreibung sagt aus, für welche Aktion der Job steht
 * cookie: 
 
-der Job enthält auch den Cookie für welchen die Aktion ausgeführt werden soll
-* returnwert: 
+der Job enthält auch den Cookie, für welchen die Aktion ausgeführt werden soll
+* Rückgabewert: 
 
-hier wird der returnwert der methode für die der Job steht gespeichert. Die methode welchen den Job erzeugt hat kann durch das abrufen dieser variable den returnwert erhalten.
-* instanz: 
+Hier wird der Rückgabewert der Methode, für die der Job steht, gespeichert. Die Methode, welchen den Job erzeugt hat, kann durch das Abrufen dieser Variable den Rückgabewert erhalten.
+* Instanz: 
 
 enthält den Cookiemanager
 
@@ -101,10 +101,10 @@ enthält den Cookiemanager
 * COOKIE_REFRESH
 * COOKIE_VALIDATE
 
-### querryabarbeiten
-diese Funktion nimt jeden Job aus der Queue und ruft abhängig von der im Job gespeicherten Jobbeschreibung die entsprechende funktion in der instanz gespeicherterten Instanz des Jobmanagers aus.
-der returnwert der methode wird in die Variable "returnwert" des Jobs gespeichert.
-diese Funktion implementiert eine Semaphore. um zu garantieren das ein Prozess die gesamte queue abarbeitet und alle danachkommenden aufrufe ebenfals warten bis diese erste Fertig ist.
+### Query abarbeiten
+diese Funktion nimmt jeden Job aus der Queue und ruft, abhängig von der im Job gespeicherten Jobbeschreibung, die entsprechende Funktion in der gespeicherten Instanz des Jobmanagers aus.
+Der Rückgabewert der Methode wird in die Variable *"returnwert"* des Jobs gespeichert.
+Diese Funktion implementiert einen Semaphor, um zu garantieren, dass ein Prozess die gesamte Queue abarbeitet und alle darauffolgenden Aufrufe ebenfalls warten, bis diese erste fertig ist.
 
 
 
@@ -114,5 +114,5 @@ diese Funktion implementiert eine Semaphore. um zu garantieren das ein Prozess d
 
 
 # Bekannte Probleme:
-wenn der Browser keine Cookies Aktzeptiert beantragt und bekommt er jedes mal ein neues Cookie => er macht jedes mal eine neue Sesion auf => wenn die lebensdauer der cookies zu lange ist hat er dann ein problem weil diese eine Session alle 50 sessions braucht (und dan am ende selbst auch noch geblockt wird)
-Wird umgangen indem neu erstellte Cookies eine kürzere Lebensdauer haben. die längere Lebensdauer wird erst mit dem ersten Refresh zugesagt. => Sessions die Keine Cookeis aktzeptieren haben jedesmal nur kurzlebrige Cookies => dadurch aber auch ein kürzeres Time out.
+wenn der Browser keine *Cookies akzeptiert* beantragt, bekommt er jedes Mal einen neuen Cookie zugewiesen, d.h. der Browser öffnet eine neue Session. Wenn die Lebensdauer der Cookies zu lange ist, braucht diese eine Session alle erlaubten 50 Sessions und wird am Ende selbst blockiert.
+Dies wird umgangen, indem für neu erstellte Cookies eine kürzere Lebensdauer gesetzt wird. Eine längere Lebensdauer wird erst durch den ersten Refresh der Session erlaubt. Damit haben Sessions, welche keine Cookies akzeptieren, jedes Mal nur einen kurzlebenden Cookie - dadurch aber auch eine kürzere *Time Out*.
