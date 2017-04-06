@@ -65,29 +65,14 @@ Die meisten Felder sind notwendig (lassen keinen unausgefüllten Abschluss zu) u
 
 # Technische Details
 ### Regex für die Formularfelder beim Checkout
-<table>
-<tr>
-* Name: `^[A-Za-z\s\u002D]+$`
-</tr>
-<tr>
-* Vorname: `^[A-Za-z\s\u002D]+$`
-</tr>
-<tr>
-* E-Mail: wird von HTML5 überprüft
-</tr>
-<tr>
-* Telefon: `^(\u002B([0-9]|[0-9][0-9])|00([0-9]|[0-9][0-9])|001([0-9]|[0-9][0-9])|0)[[0-9]\s\u002D\u002F]{3,}$`
-</tr>
-<tr>
-* Straße: `^[A-Za-z\s\u002D]+$
-</tr>
-<tr>`
-* Hausnummer: `^[1-9][0-9]*[A-Za-z]?$`
-</tr>
-<tr>
-* PLZ: `^[0-9]{4,5}$`
-</tr>
-<tr>
-* Ort: `^[A-Za-z\s\u002D]+$`
-</tr>
-</table>
+
+| Formular-Feld | Regex                                                                                                |
+|:-------------:|:----------------------------------------------------------------------------------------------------:|
+| Name          | `^[A-Za-z\s\u002D]+$`                                                                                |
+| Vorname       | `^[A-Za-z\s\u002D]+$`                                                                                |
+| E-Mail        | wird von HTML5 überprüft                                                                             |
+| Telefon       | `^(\u002B([0-9]|[0-9][0-9])|00([0-9]|[0-9][0-9])|001([0-9]|[0-9][0-9])|0)[[0-9]\s\u002D\u002F]{3,}$` |
+| Straße        | `^[A-Za-z\s\u002D]+$`                                                                                |
+| Hausnummer    | `^[1-9][0-9]*[A-Za-z]?$`                                                                             |
+| PLZ           | `^[0-9]{4,5}$`                                                                                       |
+| Ort           | `^[A-Za-z\s\u002D]+$`                                                                                |
