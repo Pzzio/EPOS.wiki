@@ -13,17 +13,17 @@
         * Zutat entfernen
         * Zutaten-Menü Schließen
      * Warenkorb
-        * Warenkorb öffnen
-        * Artikel aus dem Warenkorb entfernen
+        * Warenkorb öffnen [X]
+        * Artikel aus dem Warenkorb entfernen [X]
         * Anzahl der Artikel im Warenkorb ändern.
         * Änderungen im Warenkorb übernehmen
         * Änderungen im Warenkorb verwerfen
-        * Warenkorb vollständig verwerfen
-        * Warenkorb auschecken
+        * Warenkorb vollständig verwerfen [X]
+        * Warenkorb auschecken [X]
 * Bestellprozess
     * Lieferzeug
-        * Lieferformular anzeigen
-        * Lieferformular absenden
+        * Lieferformular anzeigen [X]
+        * Lieferformular absenden [X]
         * Lieferformular validieren
         * Bestellung abbrechen
     * Zahlungsabwicklung
