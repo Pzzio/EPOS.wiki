@@ -115,5 +115,5 @@ Diese Funktion implementiert einen Semaphor, um zu garantieren, dass ein Prozess
 
 
 # Bekannte Probleme:
-Wenn der Browser keine **_Cookies akzeptiert_** beantragt, bekommt er jedes Mal einen neuen Cookie zugewiesen, d.h. der Browser öffnet eine neue Session. Wenn die Lebensdauer der Cookies zu lange ist, braucht diese eine Session alle erlaubten 50 Sessions und wird am Ende selbst blockiert.
+Wenn der Browser keine Cookies akzeptiert, wird bei jeder neuen Anfrage ein neuer Cookie zugewiesen, d.h. der Browser öffnet eine neue eigene Session. Wenn die Lebensdauer der Cookies zu lange ist, braucht diese eine Session alle erlaubten 50 Sessions und wird am Ende selbst blockiert.
 Dies wird umgangen, indem für neu erstellte Cookies eine kürzere Lebensdauer gesetzt wird. Eine längere Lebensdauer wird erst durch den ersten Refresh der Session erlaubt. Damit haben Sessions, welche keine Cookies akzeptieren, jedes Mal nur einen kurzlebenden Cookie - dadurch aber auch eine kürzere *Time Out*.
