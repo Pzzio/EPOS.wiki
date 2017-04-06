@@ -22,6 +22,6 @@
   Von Jetbrains
 
 ## Testing
-* [Karma](https://karma-runner.github.io/1.0/index.html)
+* ~~[Karma](https://karma-runner.github.io/1.0/index.html)
 * [Jasmine](https://jasmine.github.io/edge/introduction)
 Ist ein Testing Framework für JavaScript und ein mögliches Plugin für Karma
