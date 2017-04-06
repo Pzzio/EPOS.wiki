@@ -64,10 +64,20 @@ Auf diesem Screen findet sich ein Eingabeformular, welches dazu dient, die pers�
 Die meisten Felder sind notwendig (lassen keinen unausgefüllten Abschluss zu) und verlangen ein vorgegebenes Format.
 
 # Technische Details
+### Request Mapping
+Hier sind alle dediziert gemappten URIs aufgezählt, zusammen mit der dazugehörenden JavaScript Funktion, welche bei einem Aufruf ausgeführt wird. Alle anderen Request URIs resultieren entweder in einer Fehlermeldung oder einer Ausführung der Methode goToIndex().
+
+| Request URI    | HTTP Methode | Ausgeführte JS Methode |
+| -------------- |:------------:| ---------------------- |
+| /              | GET          | `goToIndex()`          |
+| /articles      | GET          | `goToArticles()`       |
+| /article/id    | GET          | `goToArticleView(id)`  |
+| /cart/checkout | POST         | `doPost()`             |
+
 ### Regex für die Formularfelder beim Checkout
 
 | Formular-Feld | Regex                                                                                                |
-|:-------------:|:----------------------------------------------------------------------------------------------------:|
+| ------------- | ---------------------------------------------------------------------------------------------------- |
 | Name          | `^[A-Za-z\s\u002D]+$`                                                                                |
 | Vorname       | `^[A-Za-z\s\u002D]+$`                                                                                |
 | E-Mail        | wird von HTML5 überprüft                                                                             |
