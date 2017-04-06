@@ -1,6 +1,6 @@
 ## Front-End
 ***
-* PG - <insert_your_role>
+* PG - hardest frameworkless JS developer in the northern hemisphere xxX_GET_ON_MY_LEVEL_Xxx
 * TLa - <insert_your_role>
 * TN - Layout (?)
 
