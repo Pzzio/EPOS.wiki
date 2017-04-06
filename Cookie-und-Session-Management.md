@@ -102,7 +102,7 @@ enthält den Cookiemanager
 * COOKIE_VALIDATE
 
 ### Query abarbeiten
-diese Funktion nimmt jeden Job aus der Queue und ruft, abhängig von der im Job gespeicherten Jobbeschreibung, die entsprechende Funktion in der gespeicherten Instanz des Jobmanagers aus.
+Diese Funktion nimmt jeden Job aus der Queue und ruft, abhängig von der im Job gespeicherten Jobbeschreibung, die entsprechende Funktion in der gespeicherten Instanz des Jobmanagers aus.
 Der Rückgabewert der Methode wird in die Variable *"returnwert"* des Jobs gespeichert.
 Diese Funktion implementiert einen Semaphor, um zu garantieren, dass ein Prozess die gesamte Queue abarbeitet und alle darauffolgenden Aufrufe ebenfalls warten, bis diese erste fertig ist.
 
@@ -114,5 +114,5 @@ Diese Funktion implementiert einen Semaphor, um zu garantieren, dass ein Prozess
 
 
 # Bekannte Probleme:
-wenn der Browser keine **_Cookies akzeptiert_** beantragt, bekommt er jedes Mal einen neuen Cookie zugewiesen, d.h. der Browser öffnet eine neue Session. Wenn die Lebensdauer der Cookies zu lange ist, braucht diese eine Session alle erlaubten 50 Sessions und wird am Ende selbst blockiert.
+Wenn der Browser keine **_Cookies akzeptiert_** beantragt, bekommt er jedes Mal einen neuen Cookie zugewiesen, d.h. der Browser öffnet eine neue Session. Wenn die Lebensdauer der Cookies zu lange ist, braucht diese eine Session alle erlaubten 50 Sessions und wird am Ende selbst blockiert.
 Dies wird umgangen, indem für neu erstellte Cookies eine kürzere Lebensdauer gesetzt wird. Eine längere Lebensdauer wird erst durch den ersten Refresh der Session erlaubt. Damit haben Sessions, welche keine Cookies akzeptieren, jedes Mal nur einen kurzlebenden Cookie - dadurch aber auch eine kürzere *Time Out*.
