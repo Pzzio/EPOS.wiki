@@ -48,6 +48,7 @@ Ziel dabei war es die Entwicklung von UI und JS Logik zu trennen, damit die Part
 
 ### notVue Objekt
 Alle dynamischen Elemente und Daten der Website werden somit in einem zentralen notVue Objekt gespeichert
+
 Ein Objekt mit Beispieldaten könnte wie folgt aussehen:
 
 ```
