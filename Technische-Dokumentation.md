@@ -62,3 +62,14 @@ Des Weiteren gibt es darüber eine Knopf, der dann den Checkout Screen öffnet.
 ## Bestellung abschließen (Checkout Screen)
 Auf diesem Screen findet sich ein Eingabeformular, welches dazu dient, die persönlichen Daten eines Nutzers aufzunehmen, damit dieser die Bestellung erfolgreich abschließen kann.
 Die meisten Felder sind notwendig (lassen keinen unausgefüllten Abschluss zu) und verlangen ein vorgegebenes Format.
+
+# Technische Details
+### Regex für die Formularfelder beim Checkout
+* Name: `^[A-Za-z\s\u002D]+$`
+* Vorname: `^[A-Za-z\s\u002D]+$`
+* E-Mail: wird von HTML5 überprüft
+* Telefon: `^(\u002B([0-9]|[0-9][0-9])|00([0-9]|[0-9][0-9])|001([0-9]|[0-9][0-9])|0)[[0-9]\s\u002D\u002F]{3,}$`
+* Straße: `^[A-Za-z\s\u002D]+$`
+* Hausnummer: `^[1-9][0-9]*[A-Za-z]?$`
+* PLZ: `^[0-9]{4,5}$`
+* Ort: `^[A-Za-z\s\u002D]+$`
