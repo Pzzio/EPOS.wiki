@@ -3,10 +3,10 @@
      * Artikel
         * Artikel auflisten [X]
         * Artikel anzeigen [X]
-        * Hinzufügen eines Artikels zum Warenkorb starten
+        * Hinzufügen eines Artikels zum Warenkorb starten [X]
         * Anzahl ändern
-        * Zutaten ändern
-        * Artikel zum Warenkorb hinzufügen abschließen
+        * Zutaten ändern [X]
+        * Artikel zum Warenkorb hinzufügen abschließen [X]
      * Artikel Zutaten [X]
         * Zutaten ändern Menü [X]
         * Zutat hinzufügen [X]
@@ -16,15 +16,15 @@
         * Warenkorb öffnen [X]
         * Artikel aus dem Warenkorb entfernen [X]
         * Anzahl der Artikel im Warenkorb ändern.
-        * Änderungen im Warenkorb übernehmen
-        * Änderungen im Warenkorb verwerfen
+        * Änderungen im Warenkorb übernehmen [X]
+        * Änderungen im Warenkorb verwerfen [X]
         * Warenkorb vollständig verwerfen [X]
         * Warenkorb auschecken [X]
 * Bestellprozess
     * Lieferzeug
         * Lieferformular anzeigen [X]
         * Lieferformular absenden [X]
-        * Lieferformular validieren
+        * Lieferformular validieren [X]
         * Bestellung abbrechen
     * Zahlungsabwicklung
         * Zahlungsoptionen auflisten
