@@ -7,11 +7,11 @@
         * Anzahl ändern
         * Zutaten ändern
         * Artikel zum Warenkorb hinzufügen abschließen
-     * Artikel Zutaten
-        * Zutaten ändern Menü
-        * Zutat hinzufügen
-        * Zutat entfernen
-        * Zutaten-Menü Schließen
+     * Artikel Zutaten [X]
+        * Zutaten ändern Menü [X]
+        * Zutat hinzufügen [X]
+        * Zutat entfernen [X]
+        * Zutaten-Menü Schließen [X]
      * Warenkorb
         * Warenkorb öffnen [X]
         * Artikel aus dem Warenkorb entfernen [X]
