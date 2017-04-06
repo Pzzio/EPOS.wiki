@@ -71,7 +71,7 @@ Hier sind alle dediziert gemappten URIs aufgezählt, zusammen mit der dazugehör
 | -------------- |:------------:| ---------------------- |
 | /              | GET          | `goToIndex()`          |
 | /articles      | GET          | `goToArticles()`       |
-| /article/id    | GET          | `goToArticleView(id)`  |
+| /article/<id>  | GET          | `goToArticleView(<id>)`|
 | /cart/checkout | POST         | `doPost()`             |
 
 ### Regex für die Formularfelder beim Checkout
