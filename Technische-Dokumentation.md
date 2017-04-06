@@ -39,7 +39,7 @@
 
 # TODO
 
-# 3. Intrastruktur
+# 3. Infrastruktur
 
 ## notVue.js
 Nach dem bestehenden Pflichtenheft war geplant vue.js zur Implementierung eines dynamischen DOMs zu verwenden. Da es gilt bei der Implementierung der Website keine Frameworks zu verwenden, wurde die Entscheidung getroffen, die Kern-Funktionalität von vue.js in einer eigenen Bibliothek zur Verfügung zu stellen - **notVue.js**. 
