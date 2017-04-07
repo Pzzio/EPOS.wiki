@@ -13,6 +13,10 @@
 ## Security
 * Direkter Zugriff auf die Datenspeicher (JSON Files)
 * Händischer HTTP Request (direkter Get/Post in der URI Leiste)
+## Darstellung in den verschiedenen unterstützten Browsern
+* Chrome
+* Safari 
+* Firefox
 ## Black Box Tests
 ### Funktionstests (Kunde)
 * Richtiges Laden der Website überall
