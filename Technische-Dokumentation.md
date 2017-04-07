@@ -1,40 +1,40 @@
-``# Inhaltsverzeichnis
+# Inhaltsverzeichnis
 
-1. Geschaeftsprozesse beschreiben
-2. Uebersicht
+1. Beschreibung der Geschäftsprozesse
+2. Übersicht
     * Allgemeiner Planungsablauf
     * Kommunikationsprotokolle
-    * Gedanken bei website
-        * Wie daten gespeichert werden
-    * Gedanken bei server
-        * Interner aufbau
-        * externer aufbau
+    * Gedanken zur Website
+        * Wie Daten gespeichert werden
+    * Gedanken zum Server
+        * Interner Aufbau
+        * Externer Aufbau
     * Datenbank
-        * Interner aufbau
-        * externer aufbau
-        * Wie daten gespeichert werden
+        * Interner Aufbau
+        * Externer Aufbau
+        * Wie Daten gespeichert werden
 3. Infrastruktur
     * Github
     * Entwicklungsumgebungen
     * Debugging Tools
     * Browser
     * notVue.js
-    * ordnerstrukturen (client, server, bilder, js)
-4. Aufbau website
-    * startseite
-    * artikelauswahl
-    * artikelansicht
-    * warenkorb
-    * bestellung abschliessen
-    * css
-    * javascript
-        * auflistung der methoden und deren aufgaben
-5. Aufbau server
+    * Ordnerstrukturen (Client, Server, Bilder, JS)
+4. Aufbau der Website
+    * Startseite
+    * Artikelauswahl
+    * Artikelansicht
+    * Warenkorb
+    * Bestellung abschliessen
+    * CSS
+    * JavaScript
+        * Auflistung der Methoden und deren Aufgaben
+5. Aufbau des Server
     * Sessions
-    * kommunikation zu db
+    * Kommunikation mit der Datenbank
 
-6. Gesamtsystem Bewertung
-7. Petri Netz abgleich
+6. Bewertung des Gesamtsystem
+7. Abgleich mit dem Petri Netz
 8. Inbetriebnahme
 
 # TODO
