@@ -86,6 +86,48 @@ Um beispielsweise in eine Variable "cost" im JavaScript zu schreiben, kann man e
 ```HTML
 <input nv-model="cost"></input>
 ```
+## Serverseitige Ordnerstruktur
+
+```
+.
++-- Client
+|   +-- ingredientimg
+|   |   +-- anchovies.png
+|   |   +-- artichokes.png
+|   |   +-- ...
+|   |   +-- tuna.png
+|   +-- js
+|   |   +-- LocalDatastore.js
+|   |   +-- notVue.js
+|   |   +-- notVueInstructions.js
+|   |   +-- utils.js
+|   +-- pizzaimg
+|   |   +-- capricciosa.png
+|   |   +-- frutti-di-mare.png
+|   |   +-- ...
+|   |   +-- toskana.png
+|   +-- art_background.jpg
+|   +-- design.css
+|   +-- goback.png
+|   +-- index.html
+|   +-- ahopping-cart.png
++-- Server
+|   |   +-- application_server
+|   |   |   +-- app.py
+|   |   |   +-- bspJobsystem.py
+|   |   |   +-- cookies.py
+|   |   |   +-- datastore.py
+|   |   |   +-- utils.py
+|   |   |   +-- validation.py
+|   |   +-- datastore
+|   |   |   +-- mimes.json
+|   |   |   +-- primary.json
+|   |   |   +-- secondary.json
+|   +-- footer.html
+|   +-- header.html
++-- init_bash.sh
++-- init_cmd.bat
+```
 
 # 4. Aufbau der Seite
 Die Seite ist als eine Single Page Application (SPA) implementiert, was bedeutet, dass die Seite nicht aus statischen HTML Seiten aufgebaut ist, sondern dynamisch generiert wird.
