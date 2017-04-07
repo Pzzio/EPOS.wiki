@@ -31,8 +31,10 @@
 * Änderungen vornehmen oder verwerfen
 * vollständiges Leeren des Warenkorbs
 * Bestellen und Bezahlen der Artikel
-* Ausgeben eines Fehlers bei Bestellung außerhalb der Öffnungszeiten
+* *Ausgeben eines Fehlers bei Bestellung außerhalb der Öffnungszeiten* 
 * Bestätigung und Verarbeitung des Lieferformulars 
+------------------------
+(sind nicht möglich)
 * Möglichkeit Bestellung abbrechen
 * Bezahlungsvorgang: alle möglichen Zahlungsoptionen können ausgewählt werden
 * nur eine Zahlungsoption darf gewählt werden
