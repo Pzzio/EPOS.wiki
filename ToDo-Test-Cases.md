@@ -31,16 +31,17 @@
 * Änderungen vornehmen oder verwerfen
 * vollständiges Leeren des Warenkorbs
 * Bestellen und Bezahlen der Artikel
-* *Ausgeben eines Fehlers bei Bestellung außerhalb der Öffnungszeiten* 
+* **Ausgeben eines Fehlers bei Bestellung außerhalb der Öffnungszeiten** 
 * Bestätigung und Verarbeitung des Lieferformulars 
 ------------------------
-(sind nicht möglich)
+(**sind nicht möglich**)
 * Möglichkeit Bestellung abbrechen
 * Bezahlungsvorgang: alle möglichen Zahlungsoptionen können ausgewählt werden
 * nur eine Zahlungsoption darf gewählt werden
 * Bestätigung der Zahlungsoption
 * korrekte Abwicklung der Zahlungsoption, nach Bezahlung Bestätigung senden
 * Abbrechen eines Zahlungsvorgangs
+-----------------------
 ### Stresstests
 * Tägliche Erstellung von Komplett Backup 1h nach Schließung
 * Authentifikationsinformationen(z.B.zu Paypal): Speicherung in symmetrisch verschlüsselten Datei auf Dateisystem
