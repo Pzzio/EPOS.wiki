@@ -1,14 +1,14 @@
 # Cookies
 
 ## Variablen:
-### cookie_lifespan:
+### cookie_lifespan = 600
 Anzahl in Sekunden, die ein Cookie gültig bleibt
 
 ### cookie_lifespan_short = 30
 die verkürzte Lebensdauer, die ein Cookie beim erstmaligen Erstellen bekommt(in sec)
 Default 30s)
     
-### cookie_count_limit:
+### cookie_count_limit = 50
 maximale Anzahl an Cookies, die akzeptiert werden
 
 
