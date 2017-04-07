@@ -4,7 +4,7 @@
         * Artikel auflisten [X]
         * Artikel anzeigen [X]
         * Hinzufügen eines Artikels zum Warenkorb starten [X]
-        * Anzahl ändern
+        * Anzahl ändern [X]
         * Zutaten ändern [X]
         * Artikel zum Warenkorb hinzufügen abschließen [X]
      * Artikel Zutaten [X]
@@ -15,7 +15,7 @@
      * Warenkorb
         * Warenkorb öffnen [X]
         * Artikel aus dem Warenkorb entfernen [X]
-        * Anzahl der Artikel im Warenkorb ändern.
+        * Anzahl der Artikel im Warenkorb ändern. [X]
         * Änderungen im Warenkorb übernehmen [X]
         * Änderungen im Warenkorb verwerfen [X]
         * Warenkorb vollständig verwerfen [X]
