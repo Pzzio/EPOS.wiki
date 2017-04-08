@@ -48,6 +48,35 @@
 
 # 3. Infrastruktur
 
+## utils.js
+Alle relevanten Funktionalitäten der Applikatin EPOS sind in utils.js zusammengefasst.
+Darunter fallen die folgenden Punkte:
+* Seiteninitialisierung
+* Routing
+* Inhaltsgenerierung
+* HTTP Requests
+* Warenkorbverwaltung
+
+| Aufgabenbereich | JavaScript Funktion | Beschreibung |
+|-----------------|---------------------|--------------|
+| Seiteninitialisierung | initMain()    | Es werden in dieser Methode alle relevanten Busines Daten abgefragt und ggf. geladen bzw. aktualisiert |
+| Routing         | setNewUrl()         | Die neu angeforderte URL wird in die HTML5 History eingefügt, wodurch sie dem Browser bekannt gemacht wird |
+| Routing         | forward()           | Die angeforderte URL wird an set NewUrl übergeben und die mit diesem Request asoziierte Seite wird über die entsprechende Methode aufgebaut |
+| Inhaltsgenerierung | goToIndex()      | Es wird der Index Screen aufgebaut, also die Startseite aufgerufen. |
+| Inhaltsgenerierung | goToArticles()   | Die Artikelübersicht wird aufgebaut. |
+| Inhaltsgenerierung | goToArticleView() | Eine detaillierte Ansicht eines bestimmten Artikels wird aufgebaut. |
+| Inhaltsgenerierung | goToCheckout()   | Der Checkout Screen wird aufgebaut, von dem aus man die Bestellung abschließen kann. |
+| Inhaltsgenerierung | buildCartFromLocalStorage() | Aus dem im Local Storage gespeicherten Warenkorb wird eine menschlich verständliche Darstellung generiert. |
+| Inhaltsgenerierung | priceToString()  | Der mitgegebene Preis wird aus einer Zahl zu einem menschlich leicht lesbaren String geparst |
+| Inhaltsgenerierung | getExtraIngredientsAsString() | |
+| Inhaltsgenerierung | showToasterNotification() | Eine für den Nutzer bestimmte Nachricht wird über eine einschwebende Blase (Toaster) am unteren Bildschirmrand angezeigt |
+| HTTP Requests   | performXhr()        | Diese Funktion agiert als generische Request Schnittstelle zum Server, mit ihr lassen sich alle HTTP Request Methoden ausführen. doGet() und doPost() fungieren hierbei als Wrapper für den jeweiligen Request Typen. |
+| HTTP Requests   | doGet()             | Es wird ein HTTP GET Request ausgeführt. Dabei muss die Request URL übergeben werden. Außerdem kann in einer Callback-Action festgelegt werden was geschehen soll, sobald der Request abgeschlossen ist. |
+| HTTP Requests   | doPost()            | Es wird ein HTTP POST Request ausgeführt. Dabei muss die korrekte Payload mitsamt der Request URL übergeben werden. Außerdem kann in einer Callback-Action festgelegt werden was geschehen soll, sobald der Request abgeschlossen ist. |
+| Warenkorbverwaltung | addToCart()     | Der angegebene Artikel wird in den Warenkorb eingefügt. Sollte er bereits vorhanden sein, wird lediglich seine Anzahl um 1 inkrementiert. |
+| Warenkorbverwaltung | removeFromCart() | Der Artikel an der angegebenen Stelle wird aus dem Warenkorb entfernt. Sollte er mehrfach vorhanden sein, wird lediglich seine Anzahl um 1 reduziert. |
+| Warenkorbverwaltung | doCheckout()    | Es werden alle für relevanten Daten für den Checkout zusammengefasst und in einem Post Request abgeschickt. |
+
 ## notVue.js
 Nach dem bestehenden Pflichtenheft war geplant vue.js zur Implementierung eines dynamischen DOMs zu verwenden. Da es gilt bei der Implementierung der Website keine Frameworks zu verwenden, wurde die Entscheidung getroffen, die Kern-Funktionalität von vue.js in einer eigenen Bibliothek zur Verfügung zu stellen - **notVue.js**. 
 
