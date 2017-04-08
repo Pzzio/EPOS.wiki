@@ -237,7 +237,7 @@ Sollte der Client eine ältere Revision (`ETag`) in der Anfrage übermitteln, se
 
 ### Cookie
 Der **`Cookie`** wird zur Identifizierung der Sitzung verwendet und wird in jedem Fall, API-Call und statische Ressourcen-Anfragen, geprüft und verarbeitet.
-
+`Weitere Informationen hier (Cookies und Session Management)[https://github.com/Pzzio/EPOS/wiki/Cookie-und-Session-Management]`
 ### HTTP-Body
 Der **`HTTP-Body`** wird ausschließlich bei dem Auschecken des Warenkorbs verarbeitet.
 Dort befindet sich ein vom Client übermittelter JSON Datensatz mit einer Anfrage zur Bestellungsinitiierung.
@@ -289,7 +289,7 @@ Dabei passiert jede HTTP Anfrage den Cookiemanager um die Lastbegrenzung durchf�
 Der Cookiemanager entscheidet über das Erstellen, Assoziieren und Abbauen der Kundensitzungen.
 
 Bei maximaler Serverlast erhalten neue, unbekannte Clients die Meldung einer Nicht-Verfügbarkeit des Dienstes.
-
+`Weitere Informationen hier (Cookies und Session Management)[https://github.com/Pzzio/EPOS/wiki/Cookie-und-Session-Management]`
 ### Serverlast Grenze
 Bezüglich der Garantie der Einhaltung der Serverlast Grenze kann nach aktuellster Erkentnnis keine absolute Gewährleistung stattfinden.
 * Das **Kernproblem** besteht in der Identifikation der Endpunkte. Die IP-Adresse der Kunden kann nicht als eindeutige Identifikation der Endgeräte bzw. Endbenutzer verwendet werden, dabei spielen Techniken wie PAT eine große Rolle. Die Cookies können lediglich als *schwache virtuelle Identifikationsmethode* verwendet werden, um bei normaler Benutzung die Serverlast Grenze zu gewährleisten.
