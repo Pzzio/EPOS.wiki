@@ -5,13 +5,12 @@
     * Allgemeiner Planungsablauf
     * Kommunikationsprotokolle
     * Gedanken zur Website
-        * Wie Daten gespeichert werden
+        * Speicherung von Daten
     * Gedanken zum Server
-        * Interner Aufbau
-        * Externer Aufbau
-    * Datenbank
         * Aufbau
-        * Wie Daten gespeichert werden
+    * Gedanekn zur Datenbank
+        * Aufbau
+        * Speicherung der Daten
 3. Infrastruktur
     * Github
     * Entwicklungsumgebungen
@@ -39,8 +38,15 @@
 # TODO
 
 # 2. Übersicht
-## Datenbank
+## Allgemeiner Planungsablauf
+## Kommunikationsprotokolle
+## Gedanken zur Website
+### Speicherung von Daten
+## Gedanken zum Server
 ### Aufbau
+## Gedanken zur Datenbank
+### Aufbau
+### Speicherung der Daten
 
 Die Datenbank der Anwendung liegt in Form eines JSON Files vor.
 
