@@ -3,7 +3,7 @@
 
 
 * Datamodel
-    * Articles
+    * Articles `KEY : MAIN_DATA_ARTICLES`
     ```
     {
 		"articles":[
@@ -85,7 +85,7 @@
 	   ]
     }
     ```
-    * Ingredients
+    * Ingredients  `KEY : MAIN_DATA_INGREDIENTS`
     ```
     {
 	"ingredients":[
@@ -120,7 +120,7 @@
 	   ]
     }
     ```
-    * Cart
+    * Cart  `KEY : MAIN_DATA_CART`
     ```
     {
         "articles":[
@@ -148,4 +148,96 @@
             }
         ]
     }
+    ```
+    * Payment Methods  `KEY : MAIN_DATA_PAYMENT_METHODS`
+    ```
+	{
+	   "payment_methods":[
+		  {
+			 "id":0,
+			 "name":"PayPal",
+			 "location":"/payment/paypal"
+		  },
+		  {
+			 "id":1,
+			 "name":"Sofortüberweisung",
+			 "location":"/payment/sofortueberweisung"
+		  },
+		  {
+			 "id":2,
+			 "name":"CCBill",
+			 "location":"/payment/ccbill"
+		  },
+		  {
+			 "id":3,
+			 "name":"100% FREE NO VIRUS GRATIS GRATUITO 100% LEGIT DOWNLOAD NOW!",
+			 "location":"/payment/free"
+		  }
+	   ]
+	}
+    ```
+	* Shipping Methods  `KEY : MAIN_DATA_SHIPPING_METHODS`
+    ```
+	{
+	   "shipping_methods":[
+		  {
+			 "id":0,
+			 "name":"Local Order"
+		  },
+		  {
+			 "id":1,
+			 "name":"Telephone Order"
+		  },
+		  {
+			 "id":2,
+			 "name":"Online Order"
+		  }
+	   ]
+	}
+    ```
+	* Cart  `KEY : MAIN_DATA_SHIPPING_METHODS`
+    ```
+	{
+	   "shipping_methods":[
+		  {
+			 "id":0,
+			 "name":"Local Order"
+		  },
+		  {
+			 "id":1,
+			 "name":"Telephone Order"
+		  },
+		  {
+			 "id":2,
+			 "name":"Online Order"
+		  }
+	   ]
+	}
+    ```
+	* Taxes  `KEY : MAIN_DATA_TAXES`
+    ```
+	{
+	   "taxes":[
+		  {
+			 "id":0,
+			 "type":"VAT_Type_1",
+			 "amount":0.19
+		  },
+		  {
+			 "id":1,
+			 "type":"VAT_Type_2",
+			 "amount":0.07
+		  }
+	   ]
+	}
+    ```
+	* Taxes  `KEY : MAIN_REVISIONS`
+    ```
+	{
+	   "articles":"0",
+	   "ingredients":"0",
+	   "shippingmethods":"0",
+	   "paymentmethods":"0",
+	   "taxes":"0"
+	}
     ```
