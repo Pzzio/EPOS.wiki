@@ -206,10 +206,10 @@ Dem HTTP Endpoint wird ein Custom Request Handler übergeben, an welchen die Anf
 
 Bei dem **_HTTP Request Handler_** handelt es sich um eine Erweiterung des `http.server.BaseHTTPRequestHandler`.
 Der Request Handler ist der zentrale Verarbeitungspunkt der Server-Anwendung.
-Die primäre Unterscheidung der zu verarbeitenden Anfrage erfolgt anhand der HTTP Request Method.
+Die primäre Unterscheidung der zu verarbeitenden Anfrage erfolgt anhand der `HTTP Request Method`.
 Für jede HTTP Request Method wird eine Fallunterscheidung vorgenommen, um dann die respektive Methode im Request Handler aufzurufen.
 
-### Extraktion
+### Informationen der Anfrage
 Dabei erfolgt eine Extraktion der zur Identifikation der Business-Operation notwendigen Informationen.
 Bei den Informationen der Anfrage handelt es sich um:
 * den HTTP-Header **Content-Type**, welcher *statische Ressourcen-Anfragen* und *API-Anfragen* unterscheidet
@@ -294,4 +294,4 @@ Der Extra Request Validator stellt eine Funktion für den API-Call, um den Waren
 Dabei wird die Datenfracht der Anfrage auf valide Artikel und Extrazutaten und einen korrekt errechneten Gesamtpreis überprüft.
 Dadurch wird sichergestellt, dass die Bestellung auch tatsächlich mit den internen Datensätzen der Serverapplikation übereinstimmt.
 
-**In der Prototypphase wird noch keine serverseitige Validierung der Kundendaten durchgeführt.**
+**`In der Prototypphase wird noch keine serverseitige Validierung der Kundendaten durchgeführt.`**
