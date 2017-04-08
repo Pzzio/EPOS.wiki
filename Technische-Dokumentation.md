@@ -165,6 +165,9 @@ Des Weiteren gibt es darüber eine Knopf, der dann den Checkout Screen öffnet.
 Auf diesem Screen findet sich ein Eingabeformular, welches dazu dient, die persönlichen Daten eines Nutzers aufzunehmen, damit dieser die Bestellung erfolgreich abschließen kann.
 Die meisten Felder sind notwendig (lassen keinen unausgefüllten Abschluss zu) und verlangen ein vorgegebenes Format.
 
+## CSS
+Da es sich bei dem Projekt um eine Single-Page-Applikation handelt, wurde der Fokus des Designs auf Kontinuität und Gleichheit gesetzt. Um dies zu erreichen wurden die HTML-Tags mit Klassen und IDs versehen, die dafür sorgen, dass das Auftreten einzelner Sektionen und Bereiche immer gleich ist und sich gleich verhält.
+
 # Technische Details
 ### Request Mapping
 Hier sind alle dediziert gemappten URIs aufgezählt, zusammen mit der dazugehörenden JavaScript Funktion, welche bei einem Aufruf ausgeführt wird. Alle anderen Request URIs resultieren entweder in einer Fehlermeldung oder einer Ausführung der Methode goToIndex().
