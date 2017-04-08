@@ -10,8 +10,7 @@
         * Interner Aufbau
         * Externer Aufbau
     * Datenbank
-        * Interner Aufbau
-        * Externer Aufbau
+        * Aufbau
         * Wie Daten gespeichert werden
 3. Infrastruktur
     * Github
