@@ -48,33 +48,6 @@
 ### Aufbau
 ### Speicherung der Daten
 
-Die Datenbank der Anwendung liegt in Form eines JSON Files vor.
-
-```JSON
-{
-      "id": 0,
-      "name": "Pizza Margherita",
-      "img_url": "/pizzaimg/margherita.png",
-      "thumb_img_url": "/pizzaimg/margherita.png",
-      "desc": "",
-      "base_ingredients": [
-        {
-          "id": 0
-        },
-        {
-          "id": 1
-        }
-      ],
-      "extra_ingredients": [
-        {
-          "id": 1 
-        }
-      ],
-      "base_price": 6.90,
-      "tax_id": 0
-    }
-```
-
 # 3. Infrastruktur
 
 ## notVue.js
