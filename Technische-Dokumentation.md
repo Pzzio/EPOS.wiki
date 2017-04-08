@@ -8,7 +8,7 @@
         * Speicherung von Daten
     * Gedanken zum Server
         * Aufbau
-    * Gedanekn zur Datenbank
+    * Gedanken zur Datenbank
         * Aufbau
         * Speicherung der Daten
 3. Infrastruktur
