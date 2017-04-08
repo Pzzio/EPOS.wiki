@@ -139,6 +139,10 @@ Um beispielsweise in eine Variable "cost" im JavaScript zu schreiben, kann man e
 # 4. Aufbau der Seite
 Die Seite ist als eine Single Page Application (SPA) implementiert, was bedeutet, dass die Seite nicht aus statischen HTML Seiten aufgebaut ist, sondern dynamisch generiert wird.
 Technisch gesehen befindet sich ein Nutzer während der Navigation durch die Anwendung stets auf der selben Seite, hat aber den Eindruck selbe stetig zu wechseln. Die Nachfolgenden "Seiten" werden als Screens bezeichnet und sind als die Oberfläche zu verstehen, die der Benutzer zu sehen bekommt und mit welcher er interagiert.
+Technisch basiert die SPA immer noch auf einer HTML Seite, der index.html, die bei einem Seitenaufruf normal geladen wird. Mit ihr sind alle Scripts und auch das Style-Sheet eingebunden, welche direkt im Anschluss nachgeladen werden.
+Als zentraler Logik-Baustein fungiert die utils.js Datei, welche bei ihrer Initialisierung die Applikation lauffähig macht. Dafür überprüft sie zunächst das Vorhandensein der relevanten Daten im Local Storage, bzw. deren Aktualität. Sollten sie nicht vorhanden oder veraltet sein, werden sie asynchron nachgeladen.
+Wie bereits erwähnt hat eine SPA keine echte Seitenstruktur mit verschiedenen HTML-Dateien, wie es bei einer klassischen Website der Fall ist. Dennoch soll dem Benutzer der Eindruck vermittelt werden er navigiere auf einer eben solchen Anwendung. Aus diesem Grund verändert sich beim Wechslen des Screens auch die Adressleiste des Browsers, sodass der Eindruck entsteht man habe soeben eine neue Seite aufgerufen. In Wahrheit aber werden die neuen Inhalte durch JavaScript dynamisch erzeugt. Hierfür werden eventuell verwendete Ressourcen wie Bilder über AJAX-Calls nachgeladen.
+Eine genauere Erläuterung der Funktionsweise von utils.js findet sich im entsprechenden Abschnitt.
 
 ## Startseite (Index Screen)
 Dies ist der normale Startpunkt der Applikation, auf die der Benutzer zugreift, sobald er die Anwendung aufruft. Der erste Aufruf dieser Seite liefert den einzigen statischen Inhalt, nämlich die index.html, welche die Links auf alle weiteren, verwendeten Ressourcen beinhaltet.
