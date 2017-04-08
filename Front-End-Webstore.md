@@ -122,32 +122,27 @@
     ```
     * Cart  `KEY : MAIN_DATA_CART`
     ```
-    {
-        "articles":[
-            {
-                "id":0,
-                "ingredients":[
-                    {
-                        "id":0
-                    },
-                    {
-                        "id":1
-                    }
-                ]
-            },
-            {
-                "id":0,
-                "ingredients":[
-                    {
-                        "id":0
-                    },
-                    {
-                        "id":1
-                    }
-                ]
-            }
-        ]
-    }
+	{
+	   "articles":[
+		  {
+			 "id":0,
+			 "article_id":1,
+			 "extra_ingredients":[
+
+			 ],
+			 "amount":2
+		  },
+		  {
+			 "id":1,
+			 "article_id":0,
+			 "extra_ingredients":[
+				
+			 ],
+			 "amount":1
+		  }
+	   ],
+	   "total_price":6.9
+	}
     ```
     * Payment Methods  `KEY : MAIN_DATA_PAYMENT_METHODS`
     ```
@@ -177,25 +172,6 @@
 	}
     ```
 	* Shipping Methods  `KEY : MAIN_DATA_SHIPPING_METHODS`
-    ```
-	{
-	   "shipping_methods":[
-		  {
-			 "id":0,
-			 "name":"Local Order"
-		  },
-		  {
-			 "id":1,
-			 "name":"Telephone Order"
-		  },
-		  {
-			 "id":2,
-			 "name":"Online Order"
-		  }
-	   ]
-	}
-    ```
-	* Cart  `KEY : MAIN_DATA_SHIPPING_METHODS`
     ```
 	{
 	   "shipping_methods":[
