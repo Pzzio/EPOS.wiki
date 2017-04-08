@@ -237,7 +237,7 @@ Sollte der Client eine ältere Revision (`ETag`) in der Anfrage übermitteln, se
 
 ### Cookie
 Der **`Cookie`** wird zur Identifizierung der Sitzung verwendet und wird in jedem Fall, API-Call und statische Ressourcen-Anfragen, geprüft und verarbeitet.
-`Weitere Informationen hier [Cookies und Session Management](https://github.com/Pzzio/EPOS/wiki/Cookie-und-Session-Management) `
+Weitere Informationen hier [Cookies und Session Management](https://github.com/Pzzio/EPOS/wiki/Cookie-und-Session-Management) 
 ### HTTP-Body
 Der **`HTTP-Body`** wird ausschließlich bei dem Auschecken des Warenkorbs verarbeitet.
 Dort befindet sich ein vom Client übermittelter JSON Datensatz mit einer Anfrage zur Bestellungsinitiierung.
