@@ -1,6 +1,6 @@
 # Testing Konzeption
 Für das Testing der Applikation wurde auf zwei verschiedene Weisen vorgegangen: zum einen wurden Unit-Tests für den Python-Server im Backend und das JavaScript im Frontend geschrieben und ausgeführt, zum anderen wurden auch zahlreiche Testfälle händisch von Teammitgliedern überprüft.
-Insgesamt ergibt sich eine Anzahl von 450 Test-Cases, die von beiden Verfahren abgeprüft wurden.
+Insgesamt ergibt sich eine Anzahl von 471 Test-Cases, die von beiden Verfahren abgeprüft wurden.
 
 ## Vorgehen Unit-Test im Backend
 
@@ -47,13 +47,17 @@ Insgesamt ergibt sich eine Anzahl von 450 Test-Cases, die von beiden Verfahren a
     Ergebnis: BESTANDEN
 
 ## Vorgehen Unit-Test im Frontend
+Im JavaScript Unit-Test wurden interne Funktionen auf ihre korrekte Funktionalität überprüft. Dafür wurden die Datei utilsSpec.js geschrieben, die verscheidene Funktionen testete.
+
+[https://drive.google.com/file/d/0By3PXoosvTdRRTNpU2VmTmNkSDQ/view]
+
 ## Vorgehen Nutzer-Test im Frontend
+Es wurden die verschiedenen Komponenten der Website auf ihre korrekte Funktionalität überprüft. Dafür wurden die meisten Test-Cases geschrieben, um eine möglichst gut Abdeckung zu gewährleisten. Diese Art des Testens wurde so abgewickelt, dass die beschriebenen Test-Cases eine bestimmte Ausgangssituation vorgaben und auch genau beschrieben was der Nutzer zu tun hatte. Zudem wurde ein erwartetes Ergebnis angegeben, welches nach den Tests erreicht sein sollte. Unterschied sich das tatsächliche Ergebnis von diesem, so war der Test nicht bestanden.
 
 ## Regressions-Tests
 Für die Regressions-Tests wurden folgende Fehler aus den obig erwähnten Test-Cases ausgewählt und zusammengefasst:
 * Die nicht anklickbaren Elemente in der Detailansicht
 * Die inkorrekte Berechnung des Gesamtpreises im Warenkorb
 * Die nicht funktionierenden "Entfernen" Knöpfe im Warenkorb
-* Die fehlerhafte Akzeptierung fehlerhafter Eingaben biem Checkout
-* Die nicht funktionierende Weiterleitung bei fehlerhaften URIs
+* Die fehlerhafte Akzeptierung fehlerhafter Eingaben beim Checkout
 * Das Fehlen von Öffnungszeiten
