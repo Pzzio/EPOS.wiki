@@ -257,14 +257,17 @@ Als grobe Orientierung zur Struktur auf GitHub diente folgene Grafik:
 
 Jeder Entwickler entwickelt auf seinem eigenen Development-Branch, schließt ein Entwickler die Arbeit an seinem Feature ab wird dieses auf den allgemeinen Development-Branch gemerged. Nach Ende der Entwicklung wird der Development-Branch als Master-Branch veröffentlicht.
 
-## utils.js
-Alle relevanten Funktionalitäten der Applikatin EPOS sind in utils.js zusammengefasst.
-Darunter fallen die folgenden Punkte:
-* Seiteninitialisierung
-* Routing
-* Inhaltsgenerierung
-* HTTP Requests
-* Warenkorbverwaltung
+## JavaScript Architektur
+Die funktionalen Bausteine der Applikation sind nach ihrer jeweiligen Aufgabe gruppiert und in verschiedenen JaaScript Dateien zusammengefasst.
+
+| JavaScript Datei | Aufgabenbereich |
+|------------------|-----------------|
+|routing.js|Routing und Seitennavigation|
+| httpRequests.js | HTTP Methoden |
+| contents.js     | Inhaltsgenerierung für die Seite|
+|core.js|Abstraktion der Funktionalitäten der Seite, dient als Schnittstelle zwischen Seite und Logik|
+
+Die logischen Funktionen der JavaScript Komponenten sind hier aufgelistet und genauer beschriben
 
 | Aufgabenbereich | JavaScript Funktion | Beschreibung |
 |-----------------|---------------------|--------------|
@@ -274,6 +277,8 @@ Darunter fallen die folgenden Punkte:
 | Inhaltsgenerierung | goToIndex()      | Es wird der Index Screen aufgebaut, also die Startseite aufgerufen. |
 | Inhaltsgenerierung | goToArticles()   | Die Artikelübersicht wird aufgebaut. |
 | Inhaltsgenerierung | goToArticleView() | Eine detaillierte Ansicht eines bestimmten Artikels wird aufgebaut. |
+| Inhaltsgenerierung | calculateSinglePriceFromCartArticle() | Berechnet den sich ergebenden Gesamtpreis eines Artikels zusammen mit seinen Extrazutaten. |
+| Inhaltsgenerierung | updateCartPrice() | Aktualisiert den gegenwärtigen Gesamtpreis im Warenkorb und ebenso die notVue Komponenten. |
 | Inhaltsgenerierung | goToCheckout()   | Der Checkout Screen wird aufgebaut, von dem aus man die Bestellung abschließen kann. |
 | Inhaltsgenerierung | buildCartFromLocalStorage() | Aus dem im Local Storage gespeicherten Warenkorb wird eine menschlich verständliche Darstellung generiert. |
 | Inhaltsgenerierung | priceToString()  | Der mitgegebene Preis wird aus einer Zahl zu einem menschlich leicht lesbaren String geparst. |
@@ -285,6 +290,9 @@ Darunter fallen die folgenden Punkte:
 | Warenkorbverwaltung | addToCart()     | Der angegebene Artikel wird in den Warenkorb eingefügt. Sollte er bereits vorhanden sein, wird lediglich seine Anzahl um 1 inkrementiert. |
 | Warenkorbverwaltung | removeFromCart() | Der Artikel an der angegebenen Stelle wird aus dem Warenkorb entfernt. Sollte er mehrfach vorhanden sein, wird lediglich seine Anzahl um 1 reduziert. |
 | Warenkorbverwaltung | doCheckout()    | Es werden alle für relevanten Daten für den Checkout zusammengefasst und in einem Post Request abgeschickt. |
+
+core.js bildet alle Operationen auf der Seite ab und delegiert die Aufgaben weiter an die funktionalen Komponenten. Alle in HTML aufgerufenen Funktionen finden sich in dieser Datei.
+
 
 ## notVue.js
 Nach dem bestehenden Pflichtenheft war geplant vue.js zur Implementierung eines dynamischen DOMs zu verwenden. Da es gilt bei der Implementierung der Website keine Frameworks zu verwenden, wurde die Entscheidung getroffen, die Kern-Funktionalität von vue.js in einer eigenen Bibliothek zur Verfügung zu stellen - **notVue.js**. 
