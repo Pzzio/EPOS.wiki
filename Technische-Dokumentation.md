@@ -44,6 +44,134 @@
 ### Speicherung von Daten
 ## Gedanken zur Datenbank
 ### Aufbau
+Die Datenbank der Anwendung liegt in Form eines JSON Files vor.
+
+Bei Abfrage der Datenbank liefert diese ein einziges JSON-Objekt zurück. Dieses enthält die Keys: Articles, Ingredients, Taxes, Shipping Methods, Payment Methods, Customers, Payments und Orders.
+
+Jeder Key hat als Value eine Liste von weiteren Objects welche die eigentlichen Daten enthalten. Dabei ist der Aufbau wie folgt.
+* articles:
+```JSON
+{
+      "id": 0,
+      "name": "Pizza Margherita",
+      "img_url": "/pizzaimg/margherita.png",
+      "thumb_img_url": "/pizzaimg/margherita.png",
+      "desc": "",
+      "base_ingredients": [
+        {
+          "id": 0
+        },
+        {
+          "id": 1
+        }
+      ],
+      "extra_ingredients": [
+        {
+          "id": 1 
+        }
+      ],
+      "base_price": 6.90,
+      "tax_id": 0
+    }
+```
+* ingredients:
+```JSON
+{
+      "id": 0,
+      "name": "Tomaten",
+      "thumb_img_url": "/ingredientimg/tomatoes.png",
+      "desc": "",
+      "price": 0.5,
+      "tax_id": 1
+    }
+```
+* taxes:
+```JSON
+{
+      "id": 0,
+      "type": "VAT_Type_1",
+      "amount": 0.19
+    }
+```
+* shipping_methods:
+```JSON
+{
+      "id": 0,
+      "name": "Local Order"
+    }
+```
+* payment_methods:
+```JSON
+{
+      "id": 0,
+      "name": "PayPal",
+      "location": "/payment/paypal"
+    }
+```
+* customers:
+```JSON
+{
+      "id": 0,
+      "type": "Person",
+      "email": "jane-doe@xyz.edu",
+      "first_name": "Jane",
+      "last_name": "Doe",
+      "telephone": "(425) 123-4567",
+      "address": {
+        "addressCountry": "US",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "postalCode": "98052",
+        "streetAddress": "20341 Whitworth Institute 405 N. Whitworth"
+      }
+    }
+```
+* payments:
+```JSON
+{
+      "id": 1,
+      "costumer_id": 1,
+      "order_id": 1,
+      "payment_method_id": 1,
+      "date_create": "2012-04-23T18:25:43.511Z",
+      "date_finalize": "2012-04-23T18:25:47.725Z",
+      "status": "PAYMENT_STATUS_FINALIZED"
+    }
+```
+* orders:
+```JSON
+{
+      "id": 0,
+      "costumer_id": 0,
+      "payment_id": 0,
+      "order_method_id": 2,
+      "delivery_tour_id": 0,
+      "tos_accepted": true,
+      "date_create": "2012-04-23T18:25:43.511Z",
+      "status": "ORDER_STATUS_PENDING",
+      "articles": [
+        {
+          "id": 0,
+          "pizza_id": 0,
+          "name": "Pizza Magerita",
+          "thumb_img": "/pizzapics/id",
+          "base_price": 1.11,
+          "tax_value": 0.19,
+          "extra_ingredients": [
+            {
+              "id": 0,
+              "name": "Cheese",
+              "base_price": 1,
+              "tax_value": 0.07,
+              "total_price": 1.07
+            }
+          ],
+          "total_price": 2.39
+        }
+      ],
+      "total_price": 2.39
+    }
+```
 ### Speicherung der Daten
 
 # 3. Infrastruktur
