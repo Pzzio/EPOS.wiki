@@ -19,7 +19,7 @@ Insgesamt ergibt sich eine Anzahl von 450 Test-Cases, die von beiden Verfahren a
 
 3. Ziel: zeigen dass nach einem refresh die  Cookie Lebensdauer 600s beträgt
 
-    Ablauf: es wurden einfach 50 Sessions eröffnet welche 200 erwarten. Diese 50 Sessions (selber Cookie) machen sofort eine neue anfrage (also einen refresh) ebenfals 200 erwartet. darauf hin wurden 50 weitere beantragt um entsprechend zu testen dass der Server jetzt Keine mehr Aktzeptiert (return 503). nach einer 610s Pause werden dan wieder 50 beantragt. diese sollten mit 200 zurückkommen. da die refreschten Cookies eine Lebensdauer von nur 600s haben.
+    Ablauf: es wurden einfach 50 Sessions eröffnet welche 200 erwarten. Diese 50 Sessions (selber Cookie) machen sofort eine neue anfrage (also einen refresh) ebenfals 200 erwartet. darauf hin wurden 50 weitere beantragt um entsprechend zu testen dass der Server jetzt Keine mehr Aktzeptiert (return 503). nach einer 610s Pause werden dan wieder 50 beantragt. diese sollten mit 200 zurückkommen. da die refreshten Cookies eine Lebensdauer von nur 600s haben.
 
     Ergebnis: BESTANDEN
 
@@ -36,3 +36,10 @@ Insgesamt ergibt sich eine Anzahl von 450 Test-Cases, die von beiden Verfahren a
 
 ## Vorgehen Unit-Test im Frontend
 ## Vorgehen Nutzer-Test im Frontend
+
+## Regressions-Tests
+Für die Regressions-Tests wurden folgende Fehler aus den obig erwähnten Test-Cases ausgewählt und zusammengefasst:
+* Die nicht anklickbaren Elemente in der Detailansicht
+* Die inkorrekte Berechnung des Gesamtpreises im Warenkorb
+* Die fehlerhafte Akzeptierung fehlerhafter Eingaben biem Checkout
+* Die nicht funktionierende Weiterleitung bei fehlerhaften URIs
