@@ -42,6 +42,7 @@
 ## Kommunikationsprotokolle
 ## Gedanken zur Website
 ### Speicherung von Daten
+Die abgerufenen Daten werden im Local Storage abgelegt. Dabei bleibt die JSON Struktur in welcher die Daten auf dem Server liegen bestehen (siehe Gedanken zur Datenbank --> Aufbau)
 ## Gedanken zur Datenbank
 ### Aufbau
 Die Datenbank der Anwendung liegt in Form eines JSON Files vor.
