@@ -194,8 +194,7 @@ articles = self.primary.articles
 
 * get_articles_info
 ```python
-def get_articles_info(self):
-    articles_info = self.primary.articles_info
+articles_info = self.primary.articles_info
     result = JsonDto()
     result.articles_info = articles_info
     return result
@@ -203,8 +202,7 @@ def get_articles_info(self):
 
 * get_article_by_id
 ```python
-def get_article_by_id(self, id):
-    article = next((article for article in self.primary.articles if article['id'] == int(id)), None)
+article = next((article for article in self.primary.articles if article['id'] == int(id)), None)
     if article:
       st = JsonDto()
       st.from_dict(article)
@@ -213,8 +211,7 @@ def get_article_by_id(self, id):
 ```
 * get_all_articles
 ```python
-def get_all_articles(self):
-    articles = self.primary.articles
+articles = self.primary.articles
     result = JsonDto()
     result.articles = articles
     return result
