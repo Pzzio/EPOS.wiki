@@ -8,6 +8,7 @@ Insgesamt ergibt sich eine Anzahl von 471 Test-Cases, die von beiden Verfahren a
 <img src="https://github.com/Pzzio/EPOS/blob/master/unitTestsImg/JS_unit_test_failure_2.png">
 <img src="https://github.com/Pzzio/EPOS/blob/master/unitTestsImg/JS_unit_test_failure_3.png">
 <img src="https://github.com/Pzzio/EPOS/blob/master/unitTestsImg/JS_unit_test_failure_4.png">
+
 ### Cookies / Sessions
 1. Ziel: Zeigen das nach 30s die Cookies ohne Refresh ablaufen
 
