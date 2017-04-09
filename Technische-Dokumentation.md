@@ -35,8 +35,6 @@
 7. Abgleich mit dem Petri Netz
 8. Inbetriebnahme
 
-# TODO
-
 # 2. Übersicht
 ## Allgemeiner Planungsablauf
 ## Kommunikationsprotokolle
