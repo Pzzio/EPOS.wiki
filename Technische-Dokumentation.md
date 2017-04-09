@@ -177,6 +177,8 @@ Jeder Key hat als Value eine Liste von weiteren Objects welche die eigentlichen 
 ```
 ### Speicherung der Daten
 
+Eine Funktion zur Speicherung von Daten ist im derzeitigen Prototyp nicht implementiert.
+
 # 3. Infrastruktur
 
 ## utils.js
