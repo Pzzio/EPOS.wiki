@@ -119,5 +119,11 @@ Diese Funktion implementiert einen Semaphor, um zu garantieren, dass ein Prozess
 
 
 # Bekannte Probleme:
+## Browser akzeptiert keine Cookies
 Wenn der Browser keine Cookies akzeptiert, wird bei jeder neuen Anfrage ein neuer Cookie zugewiesen, d.h. der Browser öffnet eine neue eigene Session. Wenn die Lebensdauer der Cookies zu lange ist, werden sehr schnell die erlaubten 50 Sessions erreicht und die eigene Session wird am Ende selbst blockiert.
 Dies wird umgangen, indem für neu erstellte Cookies eine kürzere Lebensdauer gesetzt wird. Eine längere Lebensdauer wird erst durch den ersten Refresh der Session erlaubt. Damit haben Sessions, welche keine Cookies akzeptieren, jedes Mal nur einen kurzlebenden Cookie - dadurch aber auch eine kürzere *Time Out*.
+## erstellen der Cookie ID
+derzeit wird die CookieID nur als aktuelles Time Element + einen Random wert erzeugt. theoretisch ist es also möglich das 2 Clients den selben Cookie erhalten jedoch ist diese warscheinlichkeit verschwindend gering.
+sie müssten innerhalb der selben milli Sekunde anfragen und dan auch den selben wert bei random.random() erhalten.
+sollte dies jedoch eintreten entstehen keine Einschränkungen für den Nutzer. da die Cookies ausschließlich zur Last begrenzung dienen und keine für den Kunden sichtbare webseiten Funktion haben.
+in diesem fall währe es jedoch denkbar das mehr als die 50 sessions gleichzeitig offen sind.
