@@ -182,9 +182,12 @@ Eine Funktion zur Speicherung von Daten ist im derzeitigen Prototyp nicht implem
 # 3. Infrastruktur
 
 ## Github
+Als grobe Orientierung zur Struktur auf GitHub diente folgene Grafik:
 ![](https://www.movabletype.org/capture/MovableTypeBranchMap.png)
 
 (Quelle: https://www.movabletype.org/capture/MovableTypeBranchMap.png)
+
+Jeder Entwickler entwickelt auf seinem eigenen Development-Branch, schließt ein Entwickler die Arbeit an seinem Feature ab wird dieses auf den allgemeinen Development-Branch gemerged. Nach Ende der Entwicklung wird der Development-Branch als Master-Branch veröffentlicht.
 
 ## utils.js
 Alle relevanten Funktionalitäten der Applikatin EPOS sind in utils.js zusammengefasst.
