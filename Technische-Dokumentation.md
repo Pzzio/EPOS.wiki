@@ -174,6 +174,62 @@ Jeder Key hat als Value eine Liste von weiteren Objects welche die eigentlichen 
       "total_price": 2.39
     }
 ```
+### Interface
+
+Zum Abruf der Daten stehen die folgenden Python-Funktionen zur Verfügung:
+
+* get_articles
+```python
+articles = self.primary.articles
+    result = JsonDto()
+    result.articles = []
+    for item in articles:
+      intermediate = {}
+      intermediate['id'] = item['id']
+      intermediate['thumb_img_url'] = item['thumb_img_url']
+      intermediate['name'] = item['name']
+      result.articles.append(intermediate)
+    return result
+```
+
+* get_articles_info
+```python
+def get_articles_info(self):
+    articles_info = self.primary.articles_info
+    result = JsonDto()
+    result.articles_info = articles_info
+    return result
+```
+
+* get_article_by_id
+```python
+def get_article_by_id(self, id):
+    article = next((article for article in self.primary.articles if article['id'] == int(id)), None)
+    if article:
+      st = JsonDto()
+      st.from_dict(article)
+      return st
+    return None
+```
+* get_all_articles
+```python
+def get_all_articles(self):
+    articles = self.primary.articles
+    result = JsonDto()
+    result.articles = articles
+    return result
+```
+
+* get_ingredients (siehe get_articles)
+* get_ingredients_info (siehe get_articles_info)
+* get_ingredients_by_id (siehe get_article_by_id)
+* get_taxes_info (siehe get_articles_info)
+* get_all_taxes (siehe get_all_articles)
+* get_shipping_methods_info (siehe get_articles_info)
+* get_all_shipping_methods (siehe get_all_articles)
+* get_payment_methods_info (siehe get_articles_info)
+* get_all_payment_methods (siehe get_all_articles)
+
 ### Speicherung der Daten
 
 Eine Funktion zur Speicherung von Daten ist im derzeitigen Prototyp nicht implementiert.
