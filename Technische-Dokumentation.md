@@ -570,7 +570,8 @@ Dabei wird die Datenfracht der Anfrage auf valide Artikel und Extrazutaten und e
 Dadurch wird sichergestellt, dass die Bestellung auch tatsächlich mit den internen Datensätzen der Serverapplikation übereinstimmt.
 
 **In der Prototypphase wird noch keine serverseitige Validierung der Kundendaten durchgeführt.**
-#6. Cookie und Session Management
+
+# 6. Cookie und Session Management
 
 # Cookies
 
