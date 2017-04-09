@@ -202,6 +202,8 @@ dass sich der Besucher im ganzen Bestellprozess auf ein und derselben Seite befi
 Demnach werden im CSS Attribute für Klassen erstellt und diese den Tags im HTML zugewiesen.
 Die "Vererbung" durch Klassen-Attribute ist bei der Entwicklung einer SPA essentiell.
 Dies gilt nicht nur für die einzelnen Bereiche auf der Website, sondern auch für sämtliche Elemente wie Buttons, Listen, Icons, etc.
+Die Einteilung der Website erfolgt wie oben beschrieben in Header und Footer. Zwischen diesen Elementen befindet sich die große "article"-Sektion. Sie vererbt den innen liegenden Elementen das Flex-Layout, um es an Breite und Höhe der Sichtfeldes des Browsers anzupassen. Die Elemente innen sind "section"-HTML-Tags und beinhalten je nach Seite Pizza Bilder, Extrazutaten oder Checkout-Formulare.
+Durch das gleiche Verhalten dieser Bereiche, kann die SPA und deren Handhabung gut realisiert werden. Außerdem wird der Fokus des Users auf diesen mittleren Bereich gelenkt und durch die identische Handhabung und Gestaltung bis zur Bestellung geführt.
 
 # Technische Details
 ### Request Mapping
