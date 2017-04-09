@@ -196,6 +196,12 @@ Die meisten Felder sind notwendig (lassen keinen unausgefüllten Abschluss zu) u
 
 ## CSS
 Da es sich bei dem Projekt um eine Single-Page-Applikation handelt, wurde der Fokus des Designs auf Kontinuität und Gleichheit gesetzt. Um dies zu erreichen wurden die HTML-Tags mit Klassen und IDs versehen, die dafür sorgen, dass das Auftreten einzelner Sektionen und Bereiche immer gleich ist und sich gleich verhält.
+Auf jeder der oben genannten Seiten sind Kopf und Fuß des Website-Körpers
+und dessen Hintergrundbild identisch. Dies soll den Eindruck vermitteln,
+dass sich der Besucher im ganzen Bestellprozess auf ein und derselben Seite befindet.
+Demnach werden im CSS Attribute für Klassen erstellt und diese den Tags im HTML zugewiesen.
+Die "Vererbung" durch Klassen-Attribute ist bei der Entwicklung einer SPA essentiell.
+Dies gilt nicht nur für die einzelnen Bereiche auf der Website, sondern auch für sämtliche Elemente wie Buttons, Listen, Icons, etc.
 
 # Technische Details
 ### Request Mapping
