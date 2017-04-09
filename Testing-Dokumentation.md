@@ -41,5 +41,7 @@ Insgesamt ergibt sich eine Anzahl von 450 Test-Cases, die von beiden Verfahren a
 Für die Regressions-Tests wurden folgende Fehler aus den obig erwähnten Test-Cases ausgewählt und zusammengefasst:
 * Die nicht anklickbaren Elemente in der Detailansicht
 * Die inkorrekte Berechnung des Gesamtpreises im Warenkorb
+* Die nicht funktionierenden "Entfernen" Knöpfe im Warenkorb
 * Die fehlerhafte Akzeptierung fehlerhafter Eingaben biem Checkout
 * Die nicht funktionierende Weiterleitung bei fehlerhaften URIs
+* Das Fehlen von Öffnungszeiten
