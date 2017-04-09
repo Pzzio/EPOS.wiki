@@ -6,11 +6,33 @@ Insgesamt ergibt sich eine Anzahl von 450 Test-Cases, die von beiden Verfahren a
 
 ### Cookies / Sessions
 1. Ziel: Zeigen das nach 30s die Cookies ohne Refresh ablaufen
+
+    Ablauf: es wurden einfach 50 Sessions eröffnet welche 200 erwarten. darauf hin wurden 50 weitere beantragt um entsprechend zu testen dass der Server jetzt Keine mehr Aktzeptiert (return 503). nach einer 40s Pause wurden dan wieder 50 beantragt. diese sollten mit 200 durchkommen.
+
+    Ergebnis: BESTANDEN
+
 2. Ziel: Zeigen dass nach einem refresh die  Cookie Lebensdauer verlängert wurde
+
+    Ablauf: es wurden einfach 50 Sessions eröffnet welche 200 erwarten. Diese 50 Sessions (selber Cookie) machen sofort eine neue anfrage (also einen refresh) ebenfals 200 erwartet. darauf hin wurden 50 weitere beantragt um entsprechend zu testen dass der Server jetzt Keine mehr Aktzeptiert (return 503). nach einer 40s Pause werden dan wieder 50 beantragt. diese sollten mit 503 zurückkommen.
+
+    Ergebnis: BESTANDEN
+
 3. Ziel: zeigen dass nach einem refresh die  Cookie Lebensdauer 600s beträgt
+
+    Ablauf: es wurden einfach 50 Sessions eröffnet welche 200 erwarten. Diese 50 Sessions (selber Cookie) machen sofort eine neue anfrage (also einen refresh) ebenfals 200 erwartet. darauf hin wurden 50 weitere beantragt um entsprechend zu testen dass der Server jetzt Keine mehr Aktzeptiert (return 503). nach einer 610s Pause werden dan wieder 50 beantragt. diese sollten mit 200 zurückkommen. da die refreschten Cookies eine Lebensdauer von nur 600s haben.
+
+    Ergebnis: BESTANDEN
+
 4. Ziel: zeigen dass die Sessions auch dan noch mit ihren Cookies durchkommt wenn andere abgelehnt worden sind.
+
+    Ablauf: es wurden einfach 50 Sessions eröffnet welche 200 erwarten. Diese 50 Sessions (selber Cookie) machen sofort eine neue anfrage (also einen refresh) ebenfals 200 erwartet. darauf hin wurden 50 weitere beantragt um entsprechend zu testen dass der Server jetzt Keine mehr Aktzeptiert (return 503). nach einer 40s Pause versuchen die Ersten 50 Sessions erneut eine Anfrage mit den Cookies die sie am anfang erhalten haben. da es die Selbe session ist und die Cookies bekannt sind müssten sie ohne probleme 200 zurückbekommen.
+
+    Ergebnis: BESTANDEN
+
 5. Ziel: Testen das dass vermischen von refreshten und nicht refreshten Cookies kein Problem darstellt.
 
+
+    Ablauf: es wurden einfach 50 Sessions eröffnet welche 200 erwarten. Die ersten 25 dieser Sessions (selber Cookie) machen sofort eine neue anfrage (also einen refresh) ebenfals 200 erwartet. darauf hin wurden 50 weitere beantragt um entsprechend zu testen dass der Server jetzt Keine mehr Aktzeptiert (return 503). nach einer 40s Pause werden dan wieder 50 Sessions beantragt. die ersten 25 davon sollten mit 200 zurückkommen die restlichen 25 mit 503. da die refreschten Cookies eine Lebensdauer von nur 600s haben die nicht refreshten nur eine von 30s und somit bereits abgelaufen sein werden.
 
 ## Vorgehen Unit-Test im Frontend
 ## Vorgehen Nutzer-Test im Frontend
