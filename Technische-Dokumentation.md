@@ -183,6 +183,7 @@ Eine Funktion zur Speicherung von Daten ist im derzeitigen Prototyp nicht implem
 
 ## Github
 ![](https://www.movabletype.org/capture/MovableTypeBranchMap.png)
+(Quelle: https://www.movabletype.org/capture/MovableTypeBranchMap.png)
 
 ## utils.js
 Alle relevanten Funktionalitäten der Applikatin EPOS sind in utils.js zusammengefasst.
