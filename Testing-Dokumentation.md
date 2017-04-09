@@ -49,7 +49,7 @@ Insgesamt ergibt sich eine Anzahl von 471 Test-Cases, die von beiden Verfahren a
 ## Vorgehen Unit-Test im Frontend
 Im JavaScript Unit-Test wurden interne Funktionen auf ihre korrekte Funktionalität überprüft. Dafür wurden die Datei utilsSpec.js geschrieben, die verscheidene Funktionen testete.
 
-[https://drive.google.com/file/d/0By3PXoosvTdRRTNpU2VmTmNkSDQ/view]
+![](https://drive.google.com/file/d/0By3PXoosvTdRRTNpU2VmTmNkSDQ/view)
 
 ## Vorgehen Nutzer-Test im Frontend
 Es wurden die verschiedenen Komponenten der Website auf ihre korrekte Funktionalität überprüft. Dafür wurden die meisten Test-Cases geschrieben, um eine möglichst gut Abdeckung zu gewährleisten. Diese Art des Testens wurde so abgewickelt, dass die beschriebenen Test-Cases eine bestimmte Ausgangssituation vorgaben und auch genau beschrieben was der Nutzer zu tun hatte. Zudem wurde ein erwartetes Ergebnis angegeben, welches nach den Tests erreicht sein sollte. Unterschied sich das tatsächliche Ergebnis von diesem, so war der Test nicht bestanden.
