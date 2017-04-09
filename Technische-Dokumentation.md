@@ -181,7 +181,7 @@ Die Daten werden immer als JSON-Data-Object zurückgegeben
 class JsonDto:
   def __init__(self, b=None):
     if b:
-      self.__dict__ = json.loads(b)  # TODO; try except to send 400 to client
+      self.__dict__ = json.loads(b)
 
   def serialize(self):
     # TODO; add sanitization & validation
