@@ -176,6 +176,22 @@ Jeder Key hat als Value eine Liste von weiteren Objects welche die eigentlichen 
 ```
 ### Interface
 
+Die Daten werden immer als JSON-Data-Object zurückgegeben
+```python
+class JsonDto:
+  def __init__(self, b=None):
+    if b:
+      self.__dict__ = json.loads(b)  # TODO; try except to send 400 to client
+
+  def serialize(self):
+    # TODO; add sanitization & validation
+    dct = self.__dict__
+    return json.dumps(self.__dict__)
+
+  def from_dict(self, dct):
+    self.__dict__ = dct
+```
+
 Zum Abruf der Daten stehen die folgenden Python-Funktionen zur Verfügung:
 
 * get_articles
