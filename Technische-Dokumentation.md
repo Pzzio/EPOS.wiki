@@ -291,7 +291,17 @@ Die logischen Funktionen der JavaScript Komponenten sind hier aufgelistet und ge
 | Warenkorbverwaltung | removeFromCart() | Der Artikel an der angegebenen Stelle wird aus dem Warenkorb entfernt. Sollte er mehrfach vorhanden sein, wird lediglich seine Anzahl um 1 reduziert. |
 | Warenkorbverwaltung | doCheckout()    | Es werden alle für relevanten Daten für den Checkout zusammengefasst und in einem Post Request abgeschickt. |
 
+## core.js
 core.js bildet alle Operationen auf der Seite ab und delegiert die Aufgaben weiter an die funktionalen Komponenten. Alle in HTML aufgerufenen Funktionen finden sich in dieser Datei.
+
+## routing.js
+Alle Aufgaben, die mit der Navigation zu tun haben, werden in routing.js bearbeitet. Alle Screen-Wechsel werden hier durchgeführt und auch die Initialisierung passiert in dieser Datei. Das Weiterleiten zu einer neuen URI und das Hinzufügen eines neuen HTML5 History States werden in routing.js behandelt.
+
+## contents.js
+Die tatsächliche Darstellung der Seiteninhalte wird mit contents.js bewerkstelligt. Darunter fallen zum einen das Parsen von Inhalt zu lesbaren Strings, zum anderen die dynamische Erzeugung von DOM-Elementen. Auch die Verwaltung des Warenkorbes spielt sich in dieser Datei ab.
+
+## httpRequests.js
+Die HTTP Requests werden in httpRequests.js implementiert. Die Kommunikation mit dem Backend läuft über diese Funktionen.
 
 
 ## notVue.js
@@ -386,7 +396,7 @@ Um beispielsweise in eine Variable "cost" im JavaScript zu schreiben, kann man e
 Die Seite ist als eine Single Page Application (SPA) implementiert, was bedeutet, dass die Seite nicht aus statischen HTML Seiten aufgebaut ist, sondern dynamisch generiert wird.
 Technisch gesehen befindet sich ein Nutzer während der Navigation durch die Anwendung stets auf der selben Seite, hat aber den Eindruck selbe stetig zu wechseln. Die Nachfolgenden "Seiten" werden als Screens bezeichnet und sind als die Oberfläche zu verstehen, die der Benutzer zu sehen bekommt und mit welcher er interagiert.
 Technisch basiert die SPA immer noch auf einer HTML Seite, der index.html, die bei einem Seitenaufruf normal geladen wird. Mit ihr sind alle Scripts und auch das Style-Sheet eingebunden, welche direkt im Anschluss nachgeladen werden.
-Als zentraler Logik-Baustein fungiert die utils.js Datei, welche bei ihrer Initialisierung die Applikation lauffähig macht. Dafür überprüft sie zunächst das Vorhandensein der relevanten Daten im Local Storage, bzw. deren Aktualität. Sollten sie nicht vorhanden oder veraltet sein, werden sie asynchron nachgeladen.
+Als zentraler Logik-Baustein fungiert die core.js Datei, welche als Schnittstelle zu den weiter unten gelegenen JavaScript Dateien dient. 
 Wie bereits erwähnt hat eine SPA keine echte Seitenstruktur mit verschiedenen HTML-Dateien, wie es bei einer klassischen Website der Fall ist. Dennoch soll dem Benutzer der Eindruck vermittelt werden er navigiere auf einer eben solchen Anwendung. Aus diesem Grund verändert sich beim Wechslen des Screens auch die Adressleiste des Browsers, sodass der Eindruck entsteht man habe soeben eine neue Seite aufgerufen. In Wahrheit aber werden die neuen Inhalte durch JavaScript dynamisch erzeugt. Hierfür werden eventuell verwendete Ressourcen wie Bilder über AJAX-Calls nachgeladen.
 Eine genauere Erläuterung der Funktionsweise von utils.js findet sich im entsprechenden Abschnitt.
 
