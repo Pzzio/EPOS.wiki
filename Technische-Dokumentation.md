@@ -43,7 +43,7 @@
 ## Gedanken zur Website
 ### Speicherung von Daten
 
-Die abgerufenen Daten werden im Local Storage abgelegt. Dabei bleibt die JSON Struktur in welcher die Daten auf dem Server liegen beinahe vollständig bestehen (siehe Gedanken zur Datenbank --> Aufbau). Jedoch wird nicht das vollständige JSON-Object hinterlegt die Value-Lists als eigene Objekte. Dies erleichtert den Zugriff auf einzelne Teile des Datenbestandes.
+Die abgerufenen Daten werden im Local Storage abgelegt. Dabei bleibt die JSON Struktur in welcher die Daten auf dem Server liegen beinahe vollständig bestehen (siehe Gedanken zur Datenbank --> Aufbau). Jedoch wird nicht das vollständige JSON-Object hinterlegt, sondern die Value-Lists als eigene Objekte. Dies erleichtert den Zugriff auf einzelne Teile des Datenbestandes.
 
 ## Gedanken zur Datenbank
 ### Aufbau
