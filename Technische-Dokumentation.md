@@ -10,6 +10,7 @@
         * Aufbau
     * Gedanken zur Datenbank
         * Aufbau
+	* Interface
         * Speicherung der Daten
 3. Infrastruktur
     * Github
